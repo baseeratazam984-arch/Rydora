@@ -94,7 +94,7 @@ export default function DriverDashboardPage() {
                 <span className="chip">{activeRide.rideNumber}</span>
                 <span className="chip-success">{activeRide.status.replace(/_/g, " ")}</span>
               </div>
-              <h2 className="mt-3 font-display text-xl font-semibold text-white">
+              <h2 className="mt-3 font-display text-xl font-semibold text-strong">
                 {activeRide.passenger?.name || "Passenger"} is waiting
               </h2>
               <p className="mt-1 text-sm text-muted">
@@ -109,7 +109,7 @@ export default function DriverDashboardPage() {
                 </div>
                 <div className="rounded-xl border border-line bg-ink-2/70 px-3 py-2.5">
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Distance</p>
-                  <p className="mt-0.5 text-sm font-semibold text-white">{formatDistance(activeRide.distanceKm)}</p>
+                  <p className="mt-0.5 text-sm font-semibold text-strong">{formatDistance(activeRide.distanceKm)}</p>
                 </div>
                 <div className="rounded-xl border border-line bg-ink-2/70 px-3 py-2.5">
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Your earning</p>
@@ -169,7 +169,7 @@ export default function DriverDashboardPage() {
               title="Earnings · last 7 days"
               description="Your share after platform commission."
               action={
-                <Link href="/driver/earnings" className="text-xs font-semibold text-gold hover:text-gold-light">
+                <Link href="/driver/earnings" className="text-xs font-semibold text-gold hover:text-gold-dark">
                   Full report
                 </Link>
               }
@@ -186,7 +186,7 @@ export default function DriverDashboardPage() {
               title="Recent completed rides"
               description="Your latest trips and what you earned."
               action={
-                <Link href="/driver/history" className="text-xs font-semibold text-gold hover:text-gold-light">
+                <Link href="/driver/history" className="text-xs font-semibold text-gold hover:text-gold-dark">
                   Ride history
                 </Link>
               }
@@ -238,7 +238,7 @@ export default function DriverDashboardPage() {
           {account?.isOnline && !activeRide ? (
             <div className="card-surface p-5">
               <div className="flex items-center justify-between gap-2">
-                <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+                <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
                   <Radar size={16} className="text-gold" /> Nearby requests
                 </h3>
                 <span className="chip-gold">{pendingRequests}</span>
@@ -257,7 +257,7 @@ export default function DriverDashboardPage() {
           ) : null}
 
           <div className="card-surface p-5">
-            <h3 className="font-display text-base font-semibold text-white">Account status</h3>
+            <h3 className="font-display text-base font-semibold text-strong">Account status</h3>
             <dl className="mt-3 space-y-2.5 text-xs">
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Verification</dt>
@@ -265,11 +265,11 @@ export default function DriverDashboardPage() {
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Completed rides</dt>
-                <dd className="font-semibold text-white">{account?.completedRides || 0}</dd>
+                <dd className="font-semibold text-strong">{account?.completedRides || 0}</dd>
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Cancelled</dt>
-                <dd className="font-semibold text-white">{account?.cancelledRides || 0}</dd>
+                <dd className="font-semibold text-strong">{account?.cancelledRides || 0}</dd>
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Total commission</dt>
@@ -287,7 +287,7 @@ export default function DriverDashboardPage() {
           </div>
 
           <div className="rounded-xl border border-line bg-ink-2 p-4 text-[11px] leading-relaxed text-muted">
-            <p className="flex items-center gap-1.5 font-semibold text-white">
+            <p className="flex items-center gap-1.5 font-semibold text-strong">
               <ShieldAlert size={13} className="text-gold" /> Commission policy
             </p>
             <p className="mt-1">

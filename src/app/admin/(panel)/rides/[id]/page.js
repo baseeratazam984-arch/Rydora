@@ -152,7 +152,7 @@ export default function AdminRideDetailPage() {
         </div>
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Distance · duration</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">
+          <p className="mt-1 font-display text-lg font-semibold text-strong">
             {formatDistance(ride.distanceKm)} · {formatDuration(ride.durationMin)}
           </p>
         </div>
@@ -195,10 +195,10 @@ export default function AdminRideDetailPage() {
                           last ? "border-gold bg-gold" : "border-line bg-ink-2"
                         }`}
                       >
-                        {last ? <CheckCircle2 size={9} className="text-[#141008]" /> : null}
+                        {last ? <CheckCircle2 size={9} className="text-[#04332E]" /> : null}
                       </span>
                       <div className="min-w-0 flex-1">
-                        <p className={`text-sm ${last ? "font-semibold text-white" : "text-white/85"}`}>
+                        <p className={`text-sm ${last ? "font-semibold text-strong" : "text-strong/85"}`}>
                           {event.label || RIDE_STATUS_LABEL[event.status] || event.status}
                         </p>
                         <p className="mt-0.5 text-[11px] text-muted">
@@ -238,7 +238,7 @@ export default function AdminRideDetailPage() {
                         <td className="py-2.5 pr-3">
                           <Link
                             href={`/admin/drivers/${offer.driver?.id}`}
-                            className="flex items-center gap-2 font-medium text-white hover:text-gold"
+                            className="flex items-center gap-2 font-medium text-strong hover:text-gold"
                           >
                             <Avatar src={offer.driver?.profileImage} name={offer.driver?.name} size="xs" />
                             <span className="truncate">{offer.driver?.name || "Driver"}</span>
@@ -285,8 +285,8 @@ export default function AdminRideDetailPage() {
                       key={message.id || `${message.senderRole}-${message.at}-${index}`}
                       className={`max-w-[85%] rounded-2xl px-3 py-2 text-[13px] leading-relaxed ${
                         passenger
-                          ? "rounded-bl-sm border border-line bg-ink-2 text-white/90"
-                          : "ml-auto rounded-br-sm bg-gold/15 text-gold-light ring-1 ring-inset ring-gold/25"
+                          ? "rounded-bl-sm border border-line bg-ink-2 text-strong/90"
+                          : "ml-auto rounded-br-sm bg-gold/15 text-gold-dark ring-1 ring-inset ring-gold/25"
                       }`}
                     >
                       <p className="mb-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-muted">
@@ -306,7 +306,7 @@ export default function AdminRideDetailPage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <User size={16} className="text-gold" /> Passenger
             </h3>
             {ride.passenger ? (
@@ -316,7 +316,7 @@ export default function AdminRideDetailPage() {
                   <div className="min-w-0">
                     <Link
                       href={`/admin/users/${ride.passenger.id}`}
-                      className="truncate text-base font-semibold text-white hover:text-gold"
+                      className="truncate text-base font-semibold text-strong hover:text-gold"
                     >
                       {ride.passenger.name}
                     </Link>
@@ -341,7 +341,7 @@ export default function AdminRideDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Car size={16} className="text-gold" /> Driver
             </h3>
             {ride.driver ? (
@@ -351,7 +351,7 @@ export default function AdminRideDetailPage() {
                   <div className="min-w-0">
                     <Link
                       href={`/admin/drivers/${ride.driver.id}`}
-                      className="truncate text-base font-semibold text-white hover:text-gold"
+                      className="truncate text-base font-semibold text-strong hover:text-gold"
                     >
                       {ride.driver.name}
                     </Link>
@@ -380,7 +380,7 @@ export default function AdminRideDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Receipt size={16} className="text-gold" /> Fare breakdown
             </h3>
             <dl className="mt-3 grid gap-3 text-xs">
@@ -396,7 +396,7 @@ export default function AdminRideDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <HandCoins size={16} className="text-gold" /> Commission record
             </h3>
             {commission ? (
@@ -417,7 +417,7 @@ export default function AdminRideDetailPage() {
           </div>
 
           <div className="rounded-xl border border-line bg-ink-2 p-4 text-[11px] leading-relaxed text-muted">
-            <p className="flex items-center gap-1.5 font-semibold text-white">
+            <p className="flex items-center gap-1.5 font-semibold text-strong">
               <ShieldCheck size={13} className="text-gold" /> Admin authority
             </p>
             <p className="mt-1">

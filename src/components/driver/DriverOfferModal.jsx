@@ -93,11 +93,11 @@ export default function DriverOfferModal({ ride, open, onClose, onSubmitted }) {
           </div>
           <div>
             <p className="text-[10px] uppercase tracking-[0.1em] text-muted">Trip</p>
-            <p className="mt-1 text-sm font-semibold text-white">{formatDistance(ride.distanceKm)}</p>
+            <p className="mt-1 text-sm font-semibold text-strong">{formatDistance(ride.distanceKm)}</p>
           </div>
           <div>
             <p className="text-[10px] uppercase tracking-[0.1em] text-muted">Pickup</p>
-            <p className="mt-1 text-sm font-semibold text-white">
+            <p className="mt-1 text-sm font-semibold text-strong">
               {ride.distanceToPickupKm != null ? formatDistance(ride.distanceToPickupKm) : "—"}
             </p>
           </div>
@@ -136,7 +136,7 @@ export default function DriverOfferModal({ ride, open, onClose, onSubmitted }) {
           error={errors.message}
         />
 
-        <div className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3 text-xs leading-relaxed text-gold-light/90">
+        <div className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3 text-xs leading-relaxed text-gold-dark/90">
           <p className="flex items-center gap-1.5 font-semibold text-gold">
             <HandCoins size={14} /> Earnings estimate
           </p>

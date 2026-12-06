@@ -205,7 +205,7 @@ export default function AdminDashboardPage() {
             title="Commission · last 7 days"
             description={`Platform revenue at a ${commissionPercent}% commission rate.`}
             action={
-              <Link href="/admin/commissions" className="text-xs font-semibold text-gold hover:text-gold-light">
+              <Link href="/admin/commissions" className="text-xs font-semibold text-gold hover:text-gold-dark">
                 Full report
               </Link>
             }
@@ -230,7 +230,7 @@ export default function AdminDashboardPage() {
             title="Recent rides"
             description="Latest passenger requests and their status."
             action={
-              <Link href="/admin/rides" className="text-xs font-semibold text-gold hover:text-gold-light">
+              <Link href="/admin/rides" className="text-xs font-semibold text-gold hover:text-gold-dark">
                 All rides
               </Link>
             }
@@ -277,14 +277,14 @@ export default function AdminDashboardPage() {
                     <li key={`${item.type}-${item.id}`}>
                       <Link
                         href={item.link || "/admin"}
-                        className="flex items-start gap-3 rounded-xl px-2 py-2 transition hover:bg-white/[0.04]"
+                        className="flex items-start gap-3 rounded-xl px-2 py-2 transition hover:bg-ink-2"
                       >
                         <span className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line bg-ink-2 text-gold">
                           <Icon size={14} />
                         </span>
                         <span className="min-w-0 flex-1">
                           <span className="flex items-center justify-between gap-2">
-                            <span className="truncate text-xs font-semibold text-white">{item.title}</span>
+                            <span className="truncate text-xs font-semibold text-strong">{item.title}</span>
                             <span className="shrink-0 text-[10px] text-muted">{timeAgo(item.at)}</span>
                           </span>
                           <span className="mt-0.5 block truncate text-[11px] text-muted">{item.detail}</span>
@@ -303,7 +303,7 @@ export default function AdminDashboardPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="font-display text-base font-semibold text-white">Operations shortcuts</h3>
+            <h3 className="font-display text-base font-semibold text-strong">Operations shortcuts</h3>
             <div className="mt-3 grid grid-cols-2 gap-2">
               <Link href="/admin/drivers" className="btn-dark btn-sm">
                 <Car size={13} /> Drivers

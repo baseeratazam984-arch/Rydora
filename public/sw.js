@@ -1,5 +1,5 @@
 /* RYDORA service worker — public shell only. Never caches private data. */
-const VERSION = "rydora-v1";
+const VERSION = "rydora-v2";
 const SHELL_CACHE = `${VERSION}-shell`;
 const STATIC_CACHE = `${VERSION}-static`;
 const OFFLINE_URL = "/offline";

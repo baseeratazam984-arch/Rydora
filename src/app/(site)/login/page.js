@@ -24,9 +24,9 @@ export default function LoginPage() {
           <div className="rounded-xl border border-line bg-ink-2 px-4 py-3">
             <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">Other portals</p>
             <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 text-xs">
-              <Link href="/driver/login" className="font-semibold text-gold hover:text-gold-light">Driver sign in</Link>
-              <Link href="/driver/register" className="text-muted hover:text-white">Become a driver</Link>
-              <Link href="/admin/login" className="text-muted hover:text-white">Administrator</Link>
+              <Link href="/driver/login" className="font-semibold text-gold-dark hover:text-deep">Driver sign in</Link>
+              <Link href="/driver/register" className="text-muted hover:text-strong">Become a driver</Link>
+              <Link href="/admin/login" className="text-muted hover:text-strong">Administrator</Link>
             </div>
           </div>
         </div>

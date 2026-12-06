@@ -94,7 +94,7 @@ export default function DriverHistoryPage() {
         <div className="mb-4 grid gap-3 sm:grid-cols-3">
           <div className="card-surface px-4 py-3">
             <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Rides in view</p>
-            <p className="mt-1 font-display text-lg font-semibold text-white">{rides.length}</p>
+            <p className="mt-1 font-display text-lg font-semibold text-strong">{rides.length}</p>
           </div>
           <div className="card-surface px-4 py-3">
             <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Completed earnings</p>
@@ -102,7 +102,7 @@ export default function DriverHistoryPage() {
           </div>
           <div className="card-surface px-4 py-3">
             <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Total matching</p>
-            <p className="mt-1 font-display text-lg font-semibold text-white">{total}</p>
+            <p className="mt-1 font-display text-lg font-semibold text-strong">{total}</p>
           </div>
         </div>
       ) : null}

@@ -71,7 +71,7 @@ export default function AdminLedgerPage() {
       <div className="mb-4 grid gap-3 sm:grid-cols-3">
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Entries in view</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">{total}</p>
+          <p className="mt-1 font-display text-lg font-semibold text-strong">{total}</p>
         </div>
         <div className="card-surface px-4 py-3">
           <p className="flex items-center gap-1 text-[10px] uppercase tracking-[0.14em] text-muted">
@@ -122,11 +122,11 @@ export default function AdminLedgerPage() {
                 {transactions.map((transaction) => {
                   const credit = transaction.direction === "credit";
                   return (
-                    <tr key={transaction.id} className="transition hover:bg-white/[0.03]">
+                    <tr key={transaction.id} className="transition hover:bg-ink-2">
                       <td className="px-4 py-3">
                         <Link
                           href={`/admin/drivers/${transaction.driver?.id}`}
-                          className="flex items-center gap-2 font-semibold text-white hover:text-gold"
+                          className="flex items-center gap-2 font-semibold text-strong hover:text-gold"
                         >
                           <Avatar
                             src={transaction.driver?.profileImage}
@@ -150,7 +150,7 @@ export default function AdminLedgerPage() {
                         {credit ? "+" : "−"}
                         {formatCurrency(transaction.amount)}
                       </td>
-                      <td className="px-4 py-3 text-white">{formatCurrency(transaction.balanceAfter || 0)}</td>
+                      <td className="px-4 py-3 text-strong">{formatCurrency(transaction.balanceAfter || 0)}</td>
                       <td className="max-w-[24rem] truncate px-4 py-3 text-muted">
                         {transaction.description || "—"}
                       </td>

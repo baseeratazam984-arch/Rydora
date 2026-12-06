@@ -67,7 +67,7 @@ export default function PassengerDashboardPage() {
                   </span>
                 ) : null}
               </div>
-              <h2 className="mt-3 font-display text-xl font-semibold text-white">
+              <h2 className="mt-3 font-display text-xl font-semibold text-strong">
                 {activeRide.status === "searching"
                   ? "Finding the best driver for you"
                   : `Your ride with ${activeRide.driver?.name || "your driver"}`}
@@ -85,11 +85,11 @@ export default function PassengerDashboardPage() {
                 </div>
                 <div className="rounded-xl border border-line bg-ink-2/70 px-3 py-2.5">
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Distance</p>
-                  <p className="mt-0.5 text-sm font-semibold text-white">{formatDistance(activeRide.distanceKm)}</p>
+                  <p className="mt-0.5 text-sm font-semibold text-strong">{formatDistance(activeRide.distanceKm)}</p>
                 </div>
                 <div className="rounded-xl border border-line bg-ink-2/70 px-3 py-2.5">
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Duration</p>
-                  <p className="mt-0.5 text-sm font-semibold text-white">{formatDuration(activeRide.durationMin)}</p>
+                  <p className="mt-0.5 text-sm font-semibold text-strong">{formatDuration(activeRide.durationMin)}</p>
                 </div>
               </div>
 
@@ -163,7 +163,7 @@ export default function PassengerDashboardPage() {
               <action.icon size={18} />
             </span>
             <span className="min-w-0">
-              <span className="block text-sm font-semibold text-white">{action.label}</span>
+              <span className="block text-sm font-semibold text-strong">{action.label}</span>
               <span className="mt-0.5 block text-xs text-muted">{action.detail}</span>
             </span>
           </Link>
@@ -176,7 +176,7 @@ export default function PassengerDashboardPage() {
             title="Recent rides"
             description="Your last five trips and their latest status."
             action={
-              <Link href="/app/history" className="text-xs font-semibold text-gold hover:text-gold-light">
+              <Link href="/app/history" className="text-xs font-semibold text-gold hover:text-gold-dark">
                 View all
               </Link>
             }
@@ -208,7 +208,7 @@ export default function PassengerDashboardPage() {
 
         <aside className="space-y-4">
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Headphones size={17} className="text-gold" /> Need help?
             </h3>
             <p className="mt-1 text-xs leading-relaxed text-muted">
@@ -216,7 +216,7 @@ export default function PassengerDashboardPage() {
             </p>
             <div className="mt-3 space-y-1.5 text-sm">
               {support?.phone ? (
-                <a href={`tel:${support.phone.replace(/\s+/g, "")}`} className="block font-medium text-white hover:text-gold">
+                <a href={`tel:${support.phone.replace(/\s+/g, "")}`} className="block font-medium text-strong hover:text-gold">
                   {support.phone}
                 </a>
               ) : null}
@@ -232,7 +232,7 @@ export default function PassengerDashboardPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Route size={17} className="text-gold" /> How fares work
             </h3>
             <ul className="mt-3 space-y-2.5 text-xs leading-relaxed text-muted">

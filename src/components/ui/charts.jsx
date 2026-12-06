@@ -8,7 +8,7 @@ export function BarChart({
   valueKey = "value",
   labelKey = "label",
   currency = "Rs",
-  color = "#d6a84f",
+  color = "#00BFA6",
   formatValue,
   className = "",
 }) {
@@ -44,7 +44,7 @@ export function BarChart({
                   }}
                 />
                 <div className="pointer-events-none absolute -top-1 left-1/2 z-10 hidden -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border border-line bg-card px-2.5 py-1.5 text-[11px] shadow-xl group-hover:block">
-                  <p className="font-semibold text-white">
+                  <p className="font-semibold text-strong">
                     {formatValue ? formatValue(value) : `${currency} ${value.toLocaleString()}`}
                   </p>
                   <p className="text-muted">{item[labelKey] || item.label || item.date}</p>
@@ -65,7 +65,7 @@ export function BarChart({
   );
 }
 
-export function LineChart({ data = [], height = 170, valueKey = "value", color = "#d6a84f", className = "" }) {
+export function LineChart({ data = [], height = 170, valueKey = "value", color = "#00BFA6", className = "" }) {
   const values = data.map((item) => Number(item[valueKey]) || 0);
   const max = Math.max(1, ...values);
   const width = 600;
@@ -83,12 +83,12 @@ export function LineChart({ data = [], height = 170, valueKey = "value", color =
           </linearGradient>
         </defs>
         {[0.25, 0.5, 0.75].map((ratio) => (
-          <line key={ratio} x1="0" x2={width} y1={height * ratio} y2={height * ratio} stroke="#2a2a2a" strokeWidth="1" />
+          <line key={ratio} x1="0" x2={width} y1={height * ratio} y2={height * ratio} stroke="#d9ebe7" strokeWidth="1" />
         ))}
         <polygon points={area} fill="url(#line-fill)" />
         <polyline points={points.join(" ")} fill="none" stroke={color} strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
         {values.map((value, index) => (
-          <circle key={index} cx={index * step} cy={height - (value / max) * (height - 18) - 6} r="3" fill="#101010" stroke={color} strokeWidth="2" />
+          <circle key={index} cx={index * step} cy={height - (value / max) * (height - 18) - 6} r="3" fill="#ffffff" stroke={color} strokeWidth="2" />
         ))}
       </svg>
       <div className="mt-1 flex justify-between text-[10px] text-muted">
@@ -100,7 +100,7 @@ export function LineChart({ data = [], height = 170, valueKey = "value", color =
   );
 }
 
-export function MiniBars({ data = [], valueKey = "value", height = 34, color = "#d6a84f" }) {
+export function MiniBars({ data = [], valueKey = "value", height = 34, color = "#00BFA6" }) {
   const max = Math.max(1, ...data.map((item) => Number(item[valueKey]) || 0));
   return (
     <span className="inline-flex items-end gap-0.5" style={{ height }}>

@@ -5,7 +5,7 @@ import { MapContainer, TileLayer, Marker, Polyline, Circle, useMap, useMapEvents
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 
-const TILES = "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png";
+const TILES = "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
 const ATTRIBUTION =
   '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>';
 
@@ -111,13 +111,13 @@ export default function MapCanvas({
         <Circle
           center={[center.lat, center.lng]}
           radius={radiusKm * 1000}
-          pathOptions={{ color: "#d6a84f", weight: 1, opacity: 0.45, fillColor: "#d6a84f", fillOpacity: 0.05 }}
+          pathOptions={{ color: "#00BFA6", weight: 1, opacity: 0.45, fillColor: "#00BFA6", fillOpacity: 0.05 }}
         />
       ) : null}
       {route.length > 1 ? (
         <>
-          <Polyline positions={route.map((point) => [point.lat, point.lng])} pathOptions={{ color: "#101010", weight: 8, opacity: 0.6 }} />
-          <Polyline positions={route.map((point) => [point.lat, point.lng])} pathOptions={{ color: "#d6a84f", weight: 4, opacity: 0.95 }} />
+          <Polyline positions={route.map((point) => [point.lat, point.lng])} pathOptions={{ color: "#164e63", weight: 8, opacity: 0.25 }} />
+          <Polyline positions={route.map((point) => [point.lat, point.lng])} pathOptions={{ color: "#00BFA6", weight: 4, opacity: 0.95 }} />
         </>
       ) : null}
       {markers.map((marker, index) => (

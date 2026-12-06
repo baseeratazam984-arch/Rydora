@@ -82,7 +82,7 @@ export default function LoginForm({ role = "user", fallback = "/app", nextPrefix
           <button
             type="button"
             onClick={() => setShow((current) => !current)}
-            className="absolute right-3 top-[38px] rounded-md p-1.5 text-muted transition hover:text-white"
+            className="absolute right-3 top-[38px] rounded-md p-1.5 text-muted transition hover:text-strong"
             aria-label={show ? "Hide password" : "Show password"}
           >
             {show ? <EyeOff size={16} /> : <Eye size={16} />}
@@ -92,7 +92,7 @@ export default function LoginForm({ role = "user", fallback = "/app", nextPrefix
 
       <div className="flex items-center justify-between gap-3">
         <Checkbox label="Keep me signed in" checked={remember} onChange={(event) => setRemember(event.target.checked)} />
-        <Link href="/contact?topic=general" className="text-xs font-semibold text-gold hover:text-gold-light">
+        <Link href="/contact?topic=general" className="text-xs font-semibold text-gold-dark hover:text-deep">
           Need help?
         </Link>
       </div>

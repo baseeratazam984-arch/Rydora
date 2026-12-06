@@ -147,7 +147,7 @@ export default function AdminCommissionsPage() {
             <dl className="space-y-3 text-xs">
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Gross fares</dt>
-                <dd className="font-semibold text-white">{formatCurrency(rangeTotals.fare || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(rangeTotals.fare || 0)}</dd>
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Commission earned</dt>
@@ -163,11 +163,11 @@ export default function AdminCommissionsPage() {
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Driver earnings</dt>
-                <dd className="font-semibold text-white">{formatCurrency(rangeTotals.earning || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(rangeTotals.earning || 0)}</dd>
               </div>
               <div className="flex items-center justify-between gap-3 border-t border-line pt-3">
                 <dt className="text-muted">Rides completed</dt>
-                <dd className="font-semibold text-white">{formatNumber(rangeTotals.rides || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatNumber(rangeTotals.rides || 0)}</dd>
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Avg. commission / ride</dt>
@@ -209,11 +209,11 @@ export default function AdminCommissionsPage() {
                 </thead>
                 <tbody className="divide-y divide-line">
                   {byDriver.map((item) => (
-                    <tr key={item.driver?.id || item.driver?._id} className="transition hover:bg-white/[0.03]">
+                    <tr key={item.driver?.id || item.driver?._id} className="transition hover:bg-ink-2">
                       <td className="px-4 py-3">
                         <Link
                           href={`/admin/drivers/${item.driver?.id || item.driver?._id}`}
-                          className="flex items-center gap-2 font-semibold text-white hover:text-gold"
+                          className="flex items-center gap-2 font-semibold text-strong hover:text-gold"
                         >
                           <Avatar
                             src={item.driver?.profileImage}
@@ -226,7 +226,7 @@ export default function AdminCommissionsPage() {
                       <td className="px-4 py-3 text-muted">{formatNumber(item.rides || 0)}</td>
                       <td className="px-4 py-3 font-semibold text-gold">{formatCurrency(item.commission || 0)}</td>
                       <td className="px-4 py-3 text-error">{formatCurrency(item.pending || 0)}</td>
-                      <td className="px-4 py-3 text-white">{formatCurrency(item.earning || 0)}</td>
+                      <td className="px-4 py-3 text-strong">{formatCurrency(item.earning || 0)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -264,12 +264,12 @@ export default function AdminCommissionsPage() {
                 </thead>
                 <tbody className="divide-y divide-line">
                   {recent.map((record) => (
-                    <tr key={record.id} className="transition hover:bg-white/[0.03]">
+                    <tr key={record.id} className="transition hover:bg-ink-2">
                       <td className="px-4 py-3">
                         {record.ride ? (
                           <Link
                             href={`/admin/rides/${record.ride}`}
-                            className="font-mono text-[11px] font-semibold text-gold hover:text-gold-light"
+                            className="font-mono text-[11px] font-semibold text-gold hover:text-gold-dark"
                           >
                             {String(record.ride).slice(-6).toUpperCase()}
                           </Link>
@@ -280,12 +280,12 @@ export default function AdminCommissionsPage() {
                       <td className="px-4 py-3">
                         <Link
                           href={`/admin/drivers/${record.driver?.id}`}
-                          className="max-w-[9rem] truncate text-white hover:text-gold"
+                          className="max-w-[9rem] truncate text-strong hover:text-gold"
                         >
                           {record.driver?.name || "Driver"}
                         </Link>
                       </td>
-                      <td className="px-4 py-3 text-white">{formatCurrency(record.fare)}</td>
+                      <td className="px-4 py-3 text-strong">{formatCurrency(record.fare)}</td>
                       <td className="px-4 py-3 text-muted">{record.rate}%</td>
                       <td className="px-4 py-3 font-semibold text-gold">
                         {formatCurrency(record.commissionAmount)}

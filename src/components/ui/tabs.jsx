@@ -12,12 +12,12 @@ export function Tabs({ tabs = [], value, onChange, className = "", size = "md" }
             type="button"
             onClick={() => onChange?.(tab.value)}
             className={`${pad} shrink-0 rounded-lg font-semibold transition ${
-              active ? "bg-gold text-[#141008] shadow-[0_4px_16px_-6px_rgba(214,168,79,0.8)]" : "text-muted hover:bg-white/5 hover:text-white"
+              active ? "bg-gold text-[#04332E] shadow-[0_4px_16px_-6px_rgba(0,191,166,0.8)]" : "text-muted hover:bg-ink-2 hover:text-strong"
             }`}
           >
             {tab.label}
             {tab.count !== undefined ? (
-              <span className={`ml-1.5 rounded-full px-1.5 py-0.5 text-[10px] ${active ? "bg-black/15" : "bg-white/10"}`}>
+              <span className={`ml-1.5 rounded-full px-1.5 py-0.5 text-[10px] ${active ? "bg-deep/15" : "bg-deep/10"}`}>
                 {tab.count}
               </span>
             ) : null}
@@ -37,7 +37,7 @@ export function Segmented({ options = [], value, onChange, className = "" }) {
           type="button"
           onClick={() => onChange?.(option.value)}
           className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-            value === option.value ? "bg-gold text-[#141008]" : "text-muted hover:text-white"
+            value === option.value ? "bg-gold text-[#04332E]" : "text-muted hover:text-strong"
           }`}
         >
           {option.label}

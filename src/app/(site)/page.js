@@ -73,7 +73,7 @@ export default async function HomePage() {
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-40 top-0 h-[32rem] w-[32rem] rounded-full bg-gold/[0.08] blur-[120px]" />
           <div className="absolute -right-32 top-24 h-[26rem] w-[26rem] rounded-full bg-gold/[0.06] blur-[100px]" />
-          <div className="absolute inset-0 bg-[linear-gradient(rgba(214,168,79,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(214,168,79,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(rgba(0,191,166,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(0,191,166,0.035)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
         </div>
 
         <div className="container-x relative grid items-center gap-12 py-16 lg:grid-cols-[1.05fr_0.95fr] lg:py-24">
@@ -81,7 +81,7 @@ export default async function HomePage() {
             <span className="chip-gold">
               <Sparkles size={12} /> Live fare negotiation · No surge games
             </span>
-            <h1 className="mt-5 font-display text-4xl font-bold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="mt-5 font-display text-4xl font-bold leading-[1.06] tracking-tight text-strong sm:text-5xl lg:text-6xl">
               Your city.
               <br />
               <span className="gold-text">Your price.</span>
@@ -109,7 +109,7 @@ export default async function HomePage() {
                 { label: "Rides completed", value: stats.completedRides },
               ].map((item) => (
                 <div key={item.label}>
-                  <p className="font-display text-2xl font-semibold text-white">
+                  <p className="font-display text-2xl font-semibold text-strong">
                     {item.value.toLocaleString("en-PK")}
                     <span className="text-gold">+</span>
                   </p>
@@ -122,11 +122,11 @@ export default async function HomePage() {
           {/* Live negotiation visual */}
           <div className="animate-fade-up relative mx-auto w-full max-w-md [animation-delay:120ms]">
             <div className="absolute -inset-4 rounded-[2.5rem] bg-gold/10 blur-2xl" />
-            <div className="relative overflow-hidden rounded-3xl border border-line bg-card shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)]">
+            <div className="relative overflow-hidden rounded-3xl border border-line bg-card shadow-[0_40px_100px_-30px_rgba(22,78,99,0.16)]">
               <div className="flex items-center justify-between border-b border-line bg-ink-2/70 px-5 py-3.5">
                 <div className="flex items-center gap-2">
                   <span className="h-2 w-2 animate-pulse rounded-full bg-success" />
-                  <p className="text-xs font-semibold text-white">Live ride request</p>
+                  <p className="text-xs font-semibold text-strong">Live ride request</p>
                 </div>
                 <span className="chip-gold">Negotiating</span>
               </div>
@@ -134,12 +134,12 @@ export default async function HomePage() {
               <div className="p-5">
                 <div className="space-y-3">
                   <div className="flex items-start gap-3">
-                    <span className="mt-0.5 grid h-8 w-8 place-items-center rounded-lg bg-gold-light/15 text-gold-light">
+                    <span className="mt-0.5 grid h-8 w-8 place-items-center rounded-lg bg-gold-light/15 text-gold-dark">
                       <MapPin size={15} />
                     </span>
                     <div>
                       <p className="text-[11px] uppercase tracking-wide text-muted">Pickup</p>
-                      <p className="text-sm font-semibold text-white">Dolmen Mall, Clifton</p>
+                      <p className="text-sm font-semibold text-strong">Dolmen Mall, Clifton</p>
                     </div>
                   </div>
                   <div className="ml-4 h-5 w-px bg-gradient-to-b from-gold/60 to-line" />
@@ -149,7 +149,7 @@ export default async function HomePage() {
                     </span>
                     <div>
                       <p className="text-[11px] uppercase tracking-wide text-muted">Drop-off</p>
-                      <p className="text-sm font-semibold text-white">Jinnah International Airport</p>
+                      <p className="text-sm font-semibold text-strong">Jinnah International Airport</p>
                     </div>
                   </div>
                 </div>
@@ -163,8 +163,8 @@ export default async function HomePage() {
                 <div className="mt-5 rounded-2xl border border-gold/25 bg-gold/[0.06] p-4">
                   <div className="flex items-end justify-between">
                     <div>
-                      <p className="text-[11px] uppercase tracking-wide text-gold/80">Your offer</p>
-                      <p className="font-display text-3xl font-bold text-white">
+                      <p className="text-[11px] uppercase tracking-wide text-gold-dark">Your offer</p>
+                      <p className="font-display text-3xl font-bold text-strong">
                         {currency} 1,240
                       </p>
                     </div>
@@ -184,11 +184,11 @@ export default async function HomePage() {
                 </div>
 
                 <div className="mt-4 flex items-center gap-3 rounded-xl border border-line bg-ink-2 p-3">
-                  <span className="grid h-10 w-10 place-items-center rounded-full bg-gold/15 font-display text-sm font-bold text-gold">
+                  <span className="grid h-10 w-10 place-items-center rounded-full bg-gold/15 font-display text-sm font-bold text-gold-dark">
                     AK
                   </span>
                   <div className="min-w-0 flex-1">
-                    <p className="truncate text-sm font-semibold text-white">Ahmed K. · Toyota Corolla</p>
+                    <p className="truncate text-sm font-semibold text-strong">Ahmed K. · Toyota Corolla</p>
                     <p className="flex items-center gap-1 text-[11px] text-muted">
                       <Star size={11} className="fill-gold text-gold" /> 4.9 · 1,284 rides · Verified
                     </p>
@@ -215,7 +215,7 @@ export default async function HomePage() {
                 <item.icon size={19} />
               </span>
               <div>
-                <h3 className="font-display text-sm font-semibold text-white">{item.title}</h3>
+                <h3 className="font-display text-sm font-semibold text-strong">{item.title}</h3>
                 <p className="mt-1 text-xs leading-relaxed text-muted">{item.text}</p>
               </div>
             </div>
@@ -227,7 +227,7 @@ export default async function HomePage() {
       <section className="container-x py-16 lg:py-20">
         <div className="mx-auto max-w-2xl text-center">
           <p className="section-label justify-center">Ride your way</p>
-          <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          <h2 className="font-display text-3xl font-bold tracking-tight text-strong sm:text-4xl">
             A category for every trip
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
@@ -250,11 +250,11 @@ export default async function HomePage() {
                 </span>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-2">
-                    <h3 className="font-display text-base font-semibold text-white">{category.name}</h3>
+                    <h3 className="font-display text-base font-semibold text-strong">{category.name}</h3>
                     <ArrowRight size={15} className="text-muted transition group-hover:translate-x-0.5 group-hover:text-gold" />
                   </div>
                   <p className="mt-0.5 text-xs text-muted">{category.description}</p>
-                  <p className="mt-2 text-[11px] font-semibold text-gold">{category.seats} seats · Book now</p>
+                  <p className="mt-2 text-[11px] font-semibold text-gold-dark">{category.seats} seats · Book now</p>
                 </div>
               </Link>
             );
@@ -268,7 +268,7 @@ export default async function HomePage() {
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="section-label">How RYDORA works</p>
-              <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              <h2 className="font-display text-3xl font-bold tracking-tight text-strong sm:text-4xl">
                 Three steps to a fair ride
               </h2>
             </div>
@@ -284,11 +284,11 @@ export default async function HomePage() {
               { step: "03", icon: Navigation, title: "Ride & pay the driver", text: "Pick your driver, track the approach live, chat in-app and pay the agreed fare directly. No surprises." },
             ].map((item) => (
               <div key={item.step} className="relative rounded-2xl border border-line bg-card p-6">
-                <span className="absolute right-5 top-4 font-display text-4xl font-bold text-white/[0.04]">{item.step}</span>
-                <span className="grid h-11 w-11 place-items-center rounded-xl bg-gold text-[#141008]">
+                <span className="absolute right-5 top-4 font-display text-4xl font-bold text-strong/[0.04]">{item.step}</span>
+                <span className="grid h-11 w-11 place-items-center rounded-xl bg-gold text-[#04332E]">
                   <item.icon size={19} />
                 </span>
-                <h3 className="mt-4 font-display text-base font-semibold text-white">{item.title}</h3>
+                <h3 className="mt-4 font-display text-base font-semibold text-strong">{item.title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{item.text}</p>
               </div>
             ))}
@@ -303,7 +303,7 @@ export default async function HomePage() {
           <div className="relative grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
             <div>
               <span className="chip-gold"><Car size={12} /> For drivers</span>
-              <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              <h2 className="mt-4 font-display text-3xl font-bold tracking-tight text-strong sm:text-4xl">
                 Keep more of every fare
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
@@ -331,7 +331,7 @@ export default async function HomePage() {
                 <div key={item.label} className="rounded-2xl border border-line bg-ink/60 p-4">
                   <item.icon size={18} className="text-gold" />
                   <p className="mt-3 text-[11px] uppercase tracking-[0.12em] text-muted">{item.label}</p>
-                  <p className="mt-0.5 font-display text-sm font-semibold text-white">{item.value}</p>
+                  <p className="mt-0.5 font-display text-sm font-semibold text-strong">{item.value}</p>
                 </div>
               ))}
             </div>
@@ -353,7 +353,7 @@ export default async function HomePage() {
                   <CheckCircle2 size={18} />
                 </span>
                 <div className="min-w-0 flex-1">
-                  <p className="truncate text-sm font-semibold text-white">
+                  <p className="truncate text-sm font-semibold text-strong">
                     {ride.pickup?.label || "Pickup"} → {ride.destination?.label || "Destination"}
                   </p>
                   <p className="text-[11px] text-muted">
@@ -372,7 +372,7 @@ export default async function HomePage() {
         <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <p className="section-label">Good to know</p>
-            <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 className="font-display text-3xl font-bold tracking-tight text-strong sm:text-4xl">
               Questions, answered
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted">
@@ -407,7 +407,7 @@ export default async function HomePage() {
               },
             ].map((item) => (
               <details key={item.q} className="group rounded-xl border border-line bg-card px-5 py-4 open:border-gold/30">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-white">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-strong">
                   {item.q}
                   <span className="text-gold transition group-open:rotate-45">+</span>
                 </summary>
@@ -421,9 +421,9 @@ export default async function HomePage() {
       {/* Final CTA */}
       <section className="container-x py-16">
         <div className="relative overflow-hidden rounded-3xl border border-line bg-card px-6 py-12 text-center sm:px-12">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(214,168,79,0.12),transparent_65%)]" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(0,191,166,0.12),transparent_65%)]" />
           <div className="relative">
-            <h2 className="mx-auto max-w-2xl font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 className="mx-auto max-w-2xl font-display text-3xl font-bold tracking-tight text-strong sm:text-4xl">
               Ready to ride on your terms?
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">

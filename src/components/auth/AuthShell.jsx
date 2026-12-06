@@ -10,14 +10,14 @@ export default function AuthShell({ children, eyebrow, title, subtitle, footer, 
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-24 top-10 h-96 w-96 rounded-full bg-gold/[0.09] blur-[100px]" />
           <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-gold/[0.07] blur-[90px]" />
-          <div className="absolute inset-0 bg-[linear-gradient(rgba(214,168,79,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(214,168,79,0.04)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(rgba(0,191,166,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(0,191,166,0.04)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
         </div>
 
         <div className="relative p-10 xl:p-14">
           <Link href="/" aria-label="RYDORA home">
             <Logo size={42} />
           </Link>
-          <h1 className="mt-16 max-w-md font-display text-4xl font-bold leading-tight tracking-tight text-white xl:text-5xl">
+          <h1 className="mt-16 max-w-md font-display text-4xl font-bold leading-tight tracking-tight text-strong xl:text-5xl">
             Your city.
             <br />
             <span className="gold-text">Your price.</span>
@@ -68,7 +68,7 @@ export default function AuthShell({ children, eyebrow, title, subtitle, footer, 
         <div className={`flex flex-1 items-center justify-center px-5 pb-12 sm:px-8 ${compact ? "" : "py-4"}`}>
           <div className={`w-full ${wide ? "max-w-2xl" : "max-w-md"}`}>
             {eyebrow ? <p className="section-label">{eyebrow}</p> : null}
-            <h2 className="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">{title}</h2>
+            <h2 className="font-display text-2xl font-bold tracking-tight text-strong sm:text-3xl">{title}</h2>
             {subtitle ? <p className="mt-2 text-sm leading-relaxed text-muted">{subtitle}</p> : null}
             <div className="mt-7">{children}</div>
             {footer ? <div className="mt-6">{footer}</div> : null}

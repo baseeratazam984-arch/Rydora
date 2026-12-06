@@ -35,7 +35,7 @@ function Card({ icon: Icon, title, description, children, action }) {
             <Icon size={18} />
           </span>
           <div>
-            <h2 className="font-display text-lg font-semibold text-white">{title}</h2>
+            <h2 className="font-display text-lg font-semibold text-strong">{title}</h2>
             {description ? <p className="mt-0.5 max-w-xl text-xs leading-relaxed text-muted">{description}</p> : null}
           </div>
         </div>
@@ -347,7 +347,7 @@ export default function AdminSettingsPage() {
               required
             />
           </div>
-          <div className="mt-4 rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3 text-xs text-gold-light/90">
+          <div className="mt-4 rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3 text-xs text-gold-dark/90">
             Sample 8 km · 22 min trip:{" "}
             <strong className="font-semibold">
               {pricingPreview !== null ? formatCurrency(pricingPreview, currency) : "—"}
@@ -705,7 +705,7 @@ export default function AdminSettingsPage() {
         </Card>
       </div>
 
-      <div className="sticky bottom-4 z-20 mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-card/95 px-4 py-3 shadow-[0_20px_60px_-20px_rgba(0,0,0,0.9)] backdrop-blur">
+      <div className="sticky bottom-4 z-20 mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-card/95 px-4 py-3 shadow-[0_20px_60px_-20px_rgba(22,78,99,0.16)] backdrop-blur">
         <p className="text-xs text-muted">
           Changes apply immediately to new bookings, driver eligibility and top-up instructions.
         </p>

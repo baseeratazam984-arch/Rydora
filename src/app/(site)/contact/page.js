@@ -27,10 +27,10 @@ export default async function ContactPage() {
   return (
     <div>
       <section className="relative border-b border-line">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(214,168,79,0.09),transparent_60%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,191,166,0.09),transparent_60%)]" />
         <div className="container-x relative py-14 text-center sm:py-18">
           <p className="section-label justify-center">Contact</p>
-          <h1 className="font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="font-display text-4xl font-bold tracking-tight text-strong sm:text-5xl">
             We are here to <span className="gold-text">help</span>
           </h1>
           <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
@@ -53,7 +53,7 @@ export default async function ContactPage() {
                 </span>
                 <div className="min-w-0">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{item.label}</p>
-                  <p className="mt-0.5 break-words text-sm font-medium text-white">{item.value}</p>
+                  <p className="mt-0.5 break-words text-sm font-medium text-strong">{item.value}</p>
                 </div>
               </div>
             );
@@ -68,7 +68,7 @@ export default async function ContactPage() {
 
           <div className="rounded-2xl border border-line bg-ink-2 p-5">
             <Headphones size={18} className="text-gold" />
-            <h2 className="mt-2.5 font-display text-sm font-semibold text-white">Fastest route to a resolution</h2>
+            <h2 className="mt-2.5 font-display text-sm font-semibold text-strong">Fastest route to a resolution</h2>
             <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-muted">
               <li>• Include your ride number (RYD-…) for trip issues.</li>
               <li>• Include the top-up request number (TOP-…) for wallet issues.</li>
@@ -78,7 +78,7 @@ export default async function ContactPage() {
         </div>
 
         <div>
-          <h2 className="mb-4 font-display text-xl font-semibold text-white">Send us a message</h2>
+          <h2 className="mb-4 font-display text-xl font-semibold text-strong">Send us a message</h2>
           <ContactForm />
         </div>
       </section>

@@ -51,7 +51,7 @@ export default function ContactForm() {
         <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-success/10 text-success">
           <Send size={24} />
         </span>
-        <h3 className="mt-4 font-display text-xl font-semibold text-white">Message received</h3>
+        <h3 className="mt-4 font-display text-xl font-semibold text-strong">Message received</h3>
         <p className="mx-auto mt-2 max-w-sm text-sm text-muted">
           Thank you for reaching out. The RYDORA team usually replies within one business day.
         </p>

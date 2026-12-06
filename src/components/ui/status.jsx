@@ -79,7 +79,7 @@ export function Rating({ value = 5, count, size = 13, showValue = true, classNam
         ))}
       </span>
       {showValue ? (
-        <span className="text-xs font-semibold text-white">{(Number(value) || 0).toFixed(1)}</span>
+        <span className="text-xs font-semibold text-strong">{(Number(value) || 0).toFixed(1)}</span>
       ) : null}
       {count !== undefined ? (
         <span className="text-xs text-muted">({count})</span>

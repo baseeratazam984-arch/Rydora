@@ -23,10 +23,10 @@ export default async function AboutPage() {
   return (
     <div>
       <section className="relative border-b border-line">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(214,168,79,0.1),transparent_60%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(0,191,166,0.1),transparent_60%)]" />
         <div className="container-x relative py-14 sm:py-20">
           <span className="chip-gold"><Sparkles size={12} /> About RYDORA</span>
-          <h1 className="mt-5 max-w-3xl font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mt-5 max-w-3xl font-display text-4xl font-bold tracking-tight text-strong sm:text-5xl">
             Ride-hailing that respects <span className="gold-text">both sides</span> of the fare
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
@@ -43,7 +43,7 @@ export default async function AboutPage() {
               ["Subscription", "None"],
             ].map(([label, value]) => (
               <div key={label} className="rounded-xl border border-line bg-card p-4">
-                <p className="font-display text-xl font-bold text-white">{value}</p>
+                <p className="font-display text-xl font-bold text-strong">{value}</p>
                 <p className="mt-0.5 text-[11px] uppercase tracking-[0.12em] text-muted">{label}</p>
               </div>
             ))}
@@ -55,7 +55,7 @@ export default async function AboutPage() {
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <p className="section-label">Our mission</p>
-            <h2 className="font-display text-3xl font-bold tracking-tight text-white">
+            <h2 className="font-display text-3xl font-bold tracking-tight text-strong">
               Make every trip a negotiation, not a gamble
             </h2>
           </div>
@@ -81,7 +81,7 @@ export default async function AboutPage() {
       <section className="border-y border-line bg-ink-2/40 py-16">
         <div className="container-x">
           <p className="section-label">What we stand for</p>
-          <h2 className="font-display text-3xl font-bold tracking-tight text-white">Principles, not slogans</h2>
+          <h2 className="font-display text-3xl font-bold tracking-tight text-strong">Principles, not slogans</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
               { icon: HandCoins, title: "Fair by design", text: "Both sides see the same fare and the same commission rules. No dark patterns." },
@@ -91,7 +91,7 @@ export default async function AboutPage() {
             ].map((item) => (
               <div key={item.title} className="card-surface p-5">
                 <span className="grid h-11 w-11 place-items-center rounded-xl bg-gold/10 text-gold"><item.icon size={19} /></span>
-                <h3 className="mt-4 font-display text-base font-semibold text-white">{item.title}</h3>
+                <h3 className="mt-4 font-display text-base font-semibold text-strong">{item.title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{item.text}</p>
               </div>
             ))}
@@ -103,7 +103,7 @@ export default async function AboutPage() {
         <div className="grid gap-6 lg:grid-cols-2">
           <div className="rounded-2xl border border-line bg-card p-6 sm:p-8">
             <span className="grid h-11 w-11 place-items-center rounded-xl bg-success/10 text-success"><ShieldCheck size={20} /></span>
-            <h2 className="mt-4 font-display text-2xl font-bold text-white">Safety & verification</h2>
+            <h2 className="mt-4 font-display text-2xl font-bold text-strong">Safety & verification</h2>
             <ul className="mt-4 space-y-3 text-sm text-muted">
               {[
                 "Every driver application is reviewed by an administrator before approval.",
@@ -124,7 +124,7 @@ export default async function AboutPage() {
           <div className="space-y-4">
             <div className="rounded-2xl border border-line bg-card p-6">
               <span className="grid h-10 w-10 place-items-center rounded-xl bg-gold/10 text-gold"><Building2 size={18} /></span>
-              <h2 className="mt-3 font-display text-lg font-semibold text-white">The company</h2>
+              <h2 className="mt-3 font-display text-lg font-semibold text-strong">The company</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 RYDORA Mobility builds marketplace software for urban transport. The platform is operated locally,
                 with support, verification and wallet approvals handled by the RYDORA team.
@@ -133,7 +133,7 @@ export default async function AboutPage() {
             </div>
             <div className="rounded-2xl border border-line bg-card p-6">
               <span className="grid h-10 w-10 place-items-center rounded-xl bg-gold/10 text-gold"><HeartHandshake size={18} /></span>
-              <h2 className="mt-3 font-display text-lg font-semibold text-white">Community commitments</h2>
+              <h2 className="mt-3 font-display text-lg font-semibold text-strong">Community commitments</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted">
                 Respectful conduct is required from passengers and drivers. Ratings, ride reports and support
                 tickets feed into account reviews. Safety concerns are prioritised.
@@ -147,7 +147,7 @@ export default async function AboutPage() {
         <div className="container-x grid gap-10 lg:grid-cols-2">
           <div id="terms" className="scroll-mt-24">
             <p className="section-label">Terms</p>
-            <h2 className="font-display text-2xl font-bold text-white">Terms of use</h2>
+            <h2 className="font-display text-2xl font-bold text-strong">Terms of use</h2>
             <div className="mt-3 space-y-3 text-sm leading-relaxed text-muted">
               <p>
                 RYDORA connects passengers with independent drivers. The agreed fare is payable directly to the
@@ -167,7 +167,7 @@ export default async function AboutPage() {
           </div>
           <div id="privacy" className="scroll-mt-24">
             <p className="section-label">Privacy</p>
-            <h2 className="font-display text-2xl font-bold text-white">Privacy approach</h2>
+            <h2 className="font-display text-2xl font-bold text-strong">Privacy approach</h2>
             <div className="mt-3 space-y-3 text-sm leading-relaxed text-muted">
               <p>
                 We collect the information needed to operate rides: account details, vehicle and document data for
@@ -193,7 +193,7 @@ export default async function AboutPage() {
       <section className="container-x py-14">
         <div className="flex flex-col items-center justify-between gap-5 rounded-2xl border border-gold/25 bg-gold/[0.05] p-7 text-center sm:flex-row sm:text-left">
           <div>
-            <h2 className="font-display text-xl font-bold text-white">Want to shape how RYDORA works?</h2>
+            <h2 className="font-display text-xl font-bold text-strong">Want to shape how RYDORA works?</h2>
             <p className="mt-1 text-sm text-muted">Tell us what would make rides fairer for you.</p>
           </div>
           <Link href="/contact" className="btn-gold">Get in touch <ArrowRight size={16} /></Link>

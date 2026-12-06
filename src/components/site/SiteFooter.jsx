@@ -24,7 +24,7 @@ export default function SiteFooter({ support }) {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Platform</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">Platform</h3>
           <ul className="mt-4 space-y-2.5 text-sm text-muted">
             {[
               ["How it works", "/how-it-works"],
@@ -41,7 +41,7 @@ export default function SiteFooter({ support }) {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Account</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">Account</h3>
           <ul className="mt-4 space-y-2.5 text-sm text-muted">
             {[
               ["Sign in", "/login"],
@@ -58,7 +58,7 @@ export default function SiteFooter({ support }) {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold">Support</h3>
+          <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-dark">Support</h3>
           <ul className="mt-4 space-y-3 text-sm text-muted">
             <li className="flex items-start gap-2.5">
               <Phone size={15} className="mt-0.5 shrink-0 text-gold" />

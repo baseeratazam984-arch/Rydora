@@ -79,7 +79,7 @@ export default function AdminRidesPage() {
       <div className="mb-5 grid gap-3 sm:grid-cols-4">
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Total requests</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">{formatNumber(countsTotal(counts))}</p>
+          <p className="mt-1 font-display text-lg font-semibold text-strong">{formatNumber(countsTotal(counts))}</p>
         </div>
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Active now</p>

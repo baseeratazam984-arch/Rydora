@@ -129,11 +129,11 @@ export default function PassengerProfilePage() {
             <div className="mb-5 flex flex-wrap items-center gap-4">
               <Avatar src={form.profileImage} name={form.name || account?.name} size="2xl" ring />
               <div className="min-w-0">
-                <p className="font-display text-lg font-semibold text-white">{account?.name || "Rider"}</p>
+                <p className="font-display text-lg font-semibold text-strong">{account?.name || "Rider"}</p>
                 <p className="text-xs text-muted">Passenger account</p>
                 <div className="mt-1.5 flex items-center gap-2 text-xs text-muted">
                   <Star size={12} className="fill-gold text-gold" />
-                  <span className="font-semibold text-white">
+                  <span className="font-semibold text-strong">
                     {(account?.rating?.average || 5).toFixed(1)}
                   </span>
                   <span>· {account?.totalRides || 0} rides</span>
@@ -249,7 +249,7 @@ export default function PassengerProfilePage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <User size={16} className="text-gold" /> Account summary
             </h3>
             <dl className="mt-4 grid gap-4">
@@ -277,7 +277,7 @@ export default function PassengerProfilePage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <BadgeCheck size={16} className="text-gold" /> Trust & safety
             </h3>
             <ul className="mt-3 space-y-2.5 text-xs leading-relaxed text-muted">

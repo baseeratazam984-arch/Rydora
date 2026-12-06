@@ -157,7 +157,7 @@ export default function AdminTopUpsPage() {
                     <div className="flex flex-wrap items-center gap-2">
                       <Link
                         href={`/admin/drivers/${request.driver?.id}`}
-                        className="truncate font-semibold text-white hover:text-gold"
+                        className="truncate font-semibold text-strong hover:text-gold"
                       >
                         {request.driver?.name || "Driver"}
                       </Link>
@@ -193,7 +193,7 @@ export default function AdminTopUpsPage() {
               <div className="mt-4 grid gap-3 rounded-xl border border-line bg-ink-2 p-3.5 text-xs sm:grid-cols-2">
                 <div>
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Transaction reference</p>
-                  <p className="mt-0.5 font-mono text-white">{request.reference || "—"}</p>
+                  <p className="mt-0.5 font-mono text-strong">{request.reference || "—"}</p>
                 </div>
                 <div>
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Proof</p>
@@ -202,7 +202,7 @@ export default function AdminTopUpsPage() {
                       href={request.proofUrl}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-0.5 inline-flex items-center gap-1 font-semibold text-gold hover:text-gold-light"
+                      className="mt-0.5 inline-flex items-center gap-1 font-semibold text-gold hover:text-gold-dark"
                     >
                       Open transfer proof <ExternalLink size={12} />
                     </a>
@@ -213,7 +213,7 @@ export default function AdminTopUpsPage() {
                 {request.note ? (
                   <div className="sm:col-span-2">
                     <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Driver note</p>
-                    <p className="mt-0.5 leading-relaxed text-white/85">{request.note}</p>
+                    <p className="mt-0.5 leading-relaxed text-strong/85">{request.note}</p>
                   </div>
                 ) : null}
                 {request.status === "rejected" && request.rejectionReason ? (
@@ -288,7 +288,7 @@ export default function AdminTopUpsPage() {
         reasonPlaceholder="Explain why the transfer could not be verified. The driver sees this message."
       >
         {action?.type === "approve" ? (
-          <div className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs leading-relaxed text-gold-light/90">
+          <div className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs leading-relaxed text-gold-dark/90">
             This credits {formatCurrency(action.request.amount)} to the driver wallet and writes a ledger entry.
             Approving twice is safe — the request can only settle once.
           </div>

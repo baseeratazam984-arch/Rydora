@@ -18,9 +18,9 @@ export default function AdminLoginPage() {
       subtitle="This portal is for authorised RYDORA staff only. All actions are logged against your admin account."
       footer={
         <div className="rounded-xl border border-line bg-ink-2 px-4 py-3 text-center text-xs text-muted">
-          Not staff? <Link href="/login" className="font-semibold text-gold hover:text-gold-light">Passenger sign in</Link>
+          Not staff? <Link href="/login" className="font-semibold text-gold-dark hover:text-deep">Passenger sign in</Link>
           <span className="mx-2 text-line">·</span>
-          <Link href="/driver/login" className="text-muted hover:text-white">Driver sign in</Link>
+          <Link href="/driver/login" className="text-muted hover:text-strong">Driver sign in</Link>
         </div>
       }
     >

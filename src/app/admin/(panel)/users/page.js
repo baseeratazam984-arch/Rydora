@@ -108,7 +108,7 @@ export default function AdminUsersPage() {
       <div className="mb-4 grid gap-3 sm:grid-cols-3">
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Matching passengers</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">{formatNumber(total)}</p>
+          <p className="mt-1 font-display text-lg font-semibold text-strong">{formatNumber(total)}</p>
         </div>
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Suspended in view</p>
@@ -147,18 +147,18 @@ export default function AdminUsersPage() {
               </thead>
               <tbody className="divide-y divide-line">
                 {users.map((user) => (
-                  <tr key={user.id} className="transition hover:bg-white/[0.03]">
+                  <tr key={user.id} className="transition hover:bg-ink-2">
                     <td className="px-4 py-3">
                       <div className="flex items-center gap-3">
                         <Avatar src={user.profileImage} name={user.name} size="sm" />
                         <div className="min-w-0">
-                          <p className="truncate font-semibold text-white">{user.name}</p>
+                          <p className="truncate font-semibold text-strong">{user.name}</p>
                           <p className="truncate text-[11px] text-muted">{user.email}</p>
                         </div>
                       </div>
                     </td>
                     <td className="px-4 py-3 text-xs text-muted">{user.phone || "—"}</td>
-                    <td className="px-4 py-3 text-xs text-white">{user.stats?.rides || 0}</td>
+                    <td className="px-4 py-3 text-xs text-strong">{user.stats?.rides || 0}</td>
                     <td className="px-4 py-3 text-xs font-semibold text-gold">
                       {formatCurrency(user.stats?.spent || 0)}
                     </td>

@@ -20,7 +20,7 @@ export default function RegisterPage() {
           </p>
           <div className="rounded-xl border border-line bg-ink-2 px-4 py-3 text-center text-xs text-muted">
             Want to earn instead?{" "}
-            <Link href="/driver/register" className="font-semibold text-gold hover:text-gold-light">
+            <Link href="/driver/register" className="font-semibold text-gold-dark hover:text-deep">
               Apply as a driver
             </Link>
           </div>

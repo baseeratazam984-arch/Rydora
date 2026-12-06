@@ -213,7 +213,7 @@ export default function DriverRidePage() {
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="min-w-0">
               <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-gold">Next step</p>
-              <p className="mt-1 font-display text-lg font-semibold text-white">{action.label}</p>
+              <p className="mt-1 font-display text-lg font-semibold text-strong">{action.label}</p>
               <p className="mt-0.5 text-xs text-muted">
                 {ride.status === "accepted"
                   ? "Start driving toward the pickup point so the passenger can track you."
@@ -249,7 +249,7 @@ export default function DriverRidePage() {
           </div>
 
           <div className="card-surface p-5">
-            <h2 className="font-display text-base font-semibold text-white">Trip timeline</h2>
+            <h2 className="font-display text-base font-semibold text-strong">Trip timeline</h2>
             <ol className="mt-4 space-y-4">
               {timeline.map((event, index) => {
                 const last = index === timeline.length - 1;
@@ -263,10 +263,10 @@ export default function DriverRidePage() {
                         last ? "border-gold bg-gold" : "border-line bg-ink-2"
                       }`}
                     >
-                      {last ? <CheckCircle2 size={9} className="text-[#141008]" /> : null}
+                      {last ? <CheckCircle2 size={9} className="text-[#04332E]" /> : null}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <p className={`text-sm ${last ? "font-semibold text-white" : "text-white/85"}`}>
+                      <p className={`text-sm ${last ? "font-semibold text-strong" : "text-strong/85"}`}>
                         {event.label || RIDE_STATUS_LABEL[event.status] || event.status}
                       </p>
                       <p className="mt-0.5 text-[11px] text-muted">
@@ -295,7 +295,7 @@ export default function DriverRidePage() {
           {passenger ? (
             <div className="card-surface p-5">
               <div className="flex items-center justify-between gap-2">
-                <h2 className="font-display text-base font-semibold text-white">Passenger</h2>
+                <h2 className="font-display text-base font-semibold text-strong">Passenger</h2>
                 <span className="chip-success">
                   <ShieldCheck size={11} /> Rider
                 </span>
@@ -303,7 +303,7 @@ export default function DriverRidePage() {
               <div className="mt-3 flex items-center gap-3">
                 <Avatar src={passenger.profileImage} name={passenger.name} size="lg" ring />
                 <div className="min-w-0">
-                  <p className="truncate text-base font-semibold text-white">{passenger.name}</p>
+                  <p className="truncate text-base font-semibold text-strong">{passenger.name}</p>
                   <Rating value={passenger.rating?.average} count={passenger.rating?.count} size={12} />
                   <p className="mt-0.5 text-[11px] text-muted">{passenger.totalRides || 0} rides as passenger</p>
                 </div>
@@ -323,7 +323,7 @@ export default function DriverRidePage() {
 
           <div className="card-surface p-5">
             <div className="flex items-center justify-between gap-2">
-              <h2 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+              <h2 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
                 <Receipt size={16} className="text-gold" /> Fare & earnings
               </h2>
               <CopyButton value={ride.rideNumber} label="Copy ID" />
@@ -353,14 +353,14 @@ export default function DriverRidePage() {
                 <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold-light" />
                 <div className="min-w-0">
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Pickup</p>
-                  <p className="mt-0.5 text-xs text-white">{ride.pickup?.label || ride.pickup?.address}</p>
+                  <p className="mt-0.5 text-xs text-strong">{ride.pickup?.label || ride.pickup?.address}</p>
                 </div>
               </div>
               <div className="flex items-start gap-2 rounded-xl border border-line bg-ink-2 px-3 py-2.5">
                 <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold" />
                 <div className="min-w-0">
                   <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Drop-off</p>
-                  <p className="mt-0.5 text-xs text-white">{ride.destination?.label || ride.destination?.address}</p>
+                  <p className="mt-0.5 text-xs text-strong">{ride.destination?.label || ride.destination?.address}</p>
                 </div>
               </div>
             </div>
@@ -386,7 +386,7 @@ export default function DriverRidePage() {
           ) : null}
 
           <div className="rounded-xl border border-line bg-ink-2 p-4 text-[11px] leading-relaxed text-muted">
-            <p className="flex items-center gap-1.5 font-semibold text-white">
+            <p className="flex items-center gap-1.5 font-semibold text-strong">
               <HandCoins size={13} className="text-gold" /> Cash collection
             </p>
             <p className="mt-1">

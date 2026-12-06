@@ -66,10 +66,10 @@ export default function HowItWorksPage() {
   return (
     <div>
       <section className="relative border-b border-line">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(214,168,79,0.09),transparent_60%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,191,166,0.09),transparent_60%)]" />
         <div className="container-x relative py-14 text-center sm:py-20">
           <p className="section-label justify-center">How RYDORA works</p>
-          <h1 className="mx-auto max-w-3xl font-display text-4xl font-bold tracking-tight text-white sm:text-5xl">
+          <h1 className="mx-auto max-w-3xl font-display text-4xl font-bold tracking-tight text-strong sm:text-5xl">
             A fair fare, agreed by <span className="gold-text">both sides</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
@@ -87,16 +87,16 @@ export default function HowItWorksPage() {
         <div className="mb-9 flex items-center gap-3">
           <span className="grid h-11 w-11 place-items-center rounded-xl bg-gold/10 text-gold"><MapPin size={20} /></span>
           <div>
-            <h2 className="font-display text-2xl font-bold text-white">For passengers</h2>
+            <h2 className="font-display text-2xl font-bold text-strong">For passengers</h2>
             <p className="text-sm text-muted">From request to rating in five steps.</p>
           </div>
         </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {PASSENGER_STEPS.map((step, index) => (
             <div key={step.title} className="card-surface relative p-5">
-              <span className="absolute right-4 top-4 font-display text-3xl font-bold text-white/[0.05]">0{index + 1}</span>
+              <span className="absolute right-4 top-4 font-display text-3xl font-bold text-strong/[0.05]">0{index + 1}</span>
               <span className="grid h-10 w-10 place-items-center rounded-xl bg-gold/10 text-gold"><step.icon size={18} /></span>
-              <h3 className="mt-3.5 font-display text-base font-semibold text-white">{step.title}</h3>
+              <h3 className="mt-3.5 font-display text-base font-semibold text-strong">{step.title}</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-muted">{step.text}</p>
             </div>
           ))}
@@ -108,16 +108,16 @@ export default function HowItWorksPage() {
           <div className="mb-9 flex items-center gap-3">
             <span className="grid h-11 w-11 place-items-center rounded-xl bg-gold/10 text-gold"><Navigation size={20} /></span>
             <div>
-              <h2 className="font-display text-2xl font-bold text-white">For drivers</h2>
+              <h2 className="font-display text-2xl font-bold text-strong">For drivers</h2>
               <p className="text-sm text-muted">Verification, availability, earnings and a wallet you control.</p>
             </div>
           </div>
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {DRIVER_STEPS.map((step, index) => (
               <div key={step.title} className="card-surface relative p-5">
-                <span className="absolute right-4 top-4 font-display text-3xl font-bold text-white/[0.05]">0{index + 1}</span>
+                <span className="absolute right-4 top-4 font-display text-3xl font-bold text-strong/[0.05]">0{index + 1}</span>
                 <span className="grid h-10 w-10 place-items-center rounded-xl bg-gold/10 text-gold"><step.icon size={18} /></span>
-                <h3 className="mt-3.5 font-display text-base font-semibold text-white">{step.title}</h3>
+                <h3 className="mt-3.5 font-display text-base font-semibold text-strong">{step.title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{step.text}</p>
               </div>
             ))}
@@ -129,7 +129,7 @@ export default function HowItWorksPage() {
         <div className="grid gap-6 lg:grid-cols-3">
           <div className="rounded-2xl border border-gold/25 bg-gold/[0.05] p-6 lg:col-span-2">
             <span className="chip-gold"><Banknote size={12} /> Transparent economics</span>
-            <h2 className="mt-4 font-display text-2xl font-bold text-white">The 10% commission, explained</h2>
+            <h2 className="mt-4 font-display text-2xl font-bold text-strong">The 10% commission, explained</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               RYDORA does not charge drivers a registration or monthly fee. On every completed ride, a flat 10%
               platform commission is calculated from the agreed fare. Drivers keep the fare in cash and the
@@ -143,7 +143,7 @@ export default function HowItWorksPage() {
               ].map(([label, value], index) => (
                 <div key={label} className={`rounded-xl border p-4 ${index === 2 ? "border-success/30 bg-success/10" : "border-line bg-ink-2"}`}>
                   <p className="text-[11px] uppercase tracking-[0.12em] text-muted">{label}</p>
-                  <p className={`mt-1 font-display text-xl font-bold ${index === 2 ? "text-success" : "text-white"}`}>{value}</p>
+                  <p className={`mt-1 font-display text-xl font-bold ${index === 2 ? "text-success" : "text-strong"}`}>{value}</p>
                 </div>
               ))}
             </div>
@@ -163,7 +163,7 @@ export default function HowItWorksPage() {
               <div key={item.title} className="card-surface flex gap-3 p-5">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gold/10 text-gold"><item.icon size={18} /></span>
                 <div>
-                  <h3 className="font-display text-sm font-semibold text-white">{item.title}</h3>
+                  <h3 className="font-display text-sm font-semibold text-strong">{item.title}</h3>
                   <p className="mt-1 text-xs leading-relaxed text-muted">{item.text}</p>
                 </div>
               </div>
@@ -175,7 +175,7 @@ export default function HowItWorksPage() {
       <section className="border-t border-line bg-ink-2/40 py-14">
         <div className="container-x flex flex-col items-center justify-between gap-6 text-center sm:flex-row sm:text-left">
           <div>
-            <h2 className="font-display text-2xl font-bold text-white">Ready to try it?</h2>
+            <h2 className="font-display text-2xl font-bold text-strong">Ready to try it?</h2>
             <p className="mt-1 text-sm text-muted">Book your first negotiated ride in under a minute.</p>
           </div>
           <div className="flex flex-wrap justify-center gap-3">

@@ -14,7 +14,7 @@ export function PageHeader({ title, description, eyebrow, actions, backHref, bac
           </Link>
         ) : null}
         {eyebrow ? <p className="section-label mb-1">{eyebrow}</p> : null}
-        <h1 className="font-display text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+        <h1 className="font-display text-2xl font-semibold tracking-tight text-strong sm:text-3xl">
           {title}
         </h1>
         {description ? (
@@ -30,7 +30,7 @@ export function SectionTitle({ title, description, action, className = "" }) {
   return (
     <div className={`mb-4 flex items-end justify-between gap-4 ${className}`}>
       <div>
-        <h2 className="font-display text-lg font-semibold text-white">{title}</h2>
+        <h2 className="font-display text-lg font-semibold text-strong">{title}</h2>
         {description ? <p className="mt-0.5 text-xs text-muted">{description}</p> : null}
       </div>
       {action}
@@ -43,7 +43,7 @@ export function StatCard({ label, value, hint, icon: Icon, tone = "gold", trend,
     gold: "bg-gold/10 text-gold border-gold/20",
     success: "bg-success/10 text-success border-success/20",
     error: "bg-error/10 text-error border-error/20",
-    neutral: "bg-white/5 text-muted border-line",
+    neutral: "bg-ink-2 text-muted border-line",
   };
   return (
     <div className={`card-surface p-4 sm:p-5 ${className}`}>
@@ -74,7 +74,7 @@ export function EmptyState({ icon: Icon = Inbox, title, description, action, cla
       <span className="mb-4 grid h-14 w-14 place-items-center rounded-2xl border border-line bg-ink-2 text-gold">
         <Icon size={24} />
       </span>
-      <h3 className="font-display text-base font-semibold text-white">{title}</h3>
+      <h3 className="font-display text-base font-semibold text-strong">{title}</h3>
       {description ? <p className="mt-1.5 max-w-sm text-sm text-muted">{description}</p> : null}
       {action ? <div className="mt-5">{action}</div> : null}
     </div>
@@ -114,7 +114,7 @@ export function Pagination({ page = 1, total = 0, limit = 20, onPage, className 
   return (
     <div className={`flex items-center justify-between gap-3 border-t border-line px-4 py-3 ${className}`}>
       <p className="text-xs text-muted">
-        Page <span className="font-semibold text-white">{page}</span> of {pages} · {total} total
+        Page <span className="font-semibold text-strong">{page}</span> of {pages} · {total} total
       </p>
       <div className="flex items-center gap-2">
         <button
@@ -142,7 +142,7 @@ export function KeyValue({ label, value, className = "" }) {
   return (
     <div className={className}>
       <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{label}</dt>
-      <dd className="mt-1 text-sm font-medium text-white">{value ?? "—"}</dd>
+      <dd className="mt-1 text-sm font-medium text-strong">{value ?? "—"}</dd>
     </div>
   );
 }
@@ -158,7 +158,7 @@ export function Money({ amount, currency = "Rs", className = "" }) {
 
 export function Alert({ tone = "gold", title, children, className = "" }) {
   const tones = {
-    gold: "border-gold/30 bg-gold/10 text-gold-light",
+    gold: "border-gold/30 bg-gold/10 text-gold-dark",
     success: "border-success/30 bg-success/10 text-success",
     error: "border-error/30 bg-error/10 text-error",
     neutral: "border-line bg-ink-2 text-muted",

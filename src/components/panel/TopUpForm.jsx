@@ -68,7 +68,7 @@ export default function TopUpForm({ paymentInstructions, onCreated, compact = fa
         <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl border border-success/30 bg-success/10 text-success">
           <CheckCircle2 size={26} />
         </span>
-        <h3 className="mt-4 font-display text-lg font-semibold text-white">Top-up request submitted</h3>
+        <h3 className="mt-4 font-display text-lg font-semibold text-strong">Top-up request submitted</h3>
         <p className="mx-auto mt-1.5 max-w-md text-sm text-muted">
           Reference <span className="font-mono text-gold">{created.requestNumber}</span> is awaiting manual
           verification. Your wallet will be credited after an administrator approves the transfer.
@@ -88,7 +88,7 @@ export default function TopUpForm({ paymentInstructions, onCreated, compact = fa
     <div className="grid gap-5 lg:grid-cols-[1fr_0.95fr]">
       <form onSubmit={submit} className="card-surface space-y-4 p-5" noValidate>
         <div>
-          <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+          <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
             <Banknote size={17} className="text-gold" /> Submit a top-up
           </h3>
           <p className="mt-1 text-xs text-muted">
@@ -162,7 +162,7 @@ export default function TopUpForm({ paymentInstructions, onCreated, compact = fa
 
       <div className="space-y-4">
         <div className="card-surface p-5">
-          <h3 className="font-display text-base font-semibold text-white">
+          <h3 className="font-display text-base font-semibold text-strong">
             {paymentInstructions?.title || "Wallet top-up instructions"}
           </h3>
           {paymentInstructions?.note ? (
@@ -180,16 +180,16 @@ export default function TopUpForm({ paymentInstructions, onCreated, compact = fa
                   <dl className="mt-2 space-y-1 text-xs">
                     <div className="flex justify-between gap-3">
                       <dt className="text-muted">Account title</dt>
-                      <dd className="text-right font-medium text-white">{account.accountTitle}</dd>
+                      <dd className="text-right font-medium text-strong">{account.accountTitle}</dd>
                     </div>
                     <div className="flex justify-between gap-3">
                       <dt className="text-muted">Account number</dt>
-                      <dd className="text-right font-mono text-white">{account.accountNumber}</dd>
+                      <dd className="text-right font-mono text-strong">{account.accountNumber}</dd>
                     </div>
                     {account.bankName ? (
                       <div className="flex justify-between gap-3">
                         <dt className="text-muted">Bank</dt>
-                        <dd className="text-right text-white">{account.bankName}</dd>
+                        <dd className="text-right text-strong">{account.bankName}</dd>
                       </div>
                     ) : null}
                     {account.note ? (
@@ -206,7 +206,7 @@ export default function TopUpForm({ paymentInstructions, onCreated, compact = fa
           </div>
         </div>
 
-        <div className="rounded-xl border border-gold/25 bg-gold/[0.06] p-4 text-xs leading-relaxed text-gold-light/90">
+        <div className="rounded-xl border border-gold/25 bg-gold/[0.06] p-4 text-xs leading-relaxed text-gold-dark/90">
           <p className="font-semibold text-gold">How approval works</p>
           <p className="mt-1">
             An administrator verifies each transfer manually. Approved top-ups are credited instantly and

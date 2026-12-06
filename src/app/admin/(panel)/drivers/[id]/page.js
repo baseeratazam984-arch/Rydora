@@ -186,7 +186,7 @@ export default function AdminDriverDetailPage() {
             <div className="flex flex-wrap items-center gap-4">
               <Avatar src={driver.profileImage} name={driver.name} size="2xl" ring />
               <div className="min-w-0 flex-1">
-                <h2 className="font-display text-xl font-semibold text-white">{driver.name}</h2>
+                <h2 className="font-display text-xl font-semibold text-strong">{driver.name}</h2>
                 <p className="mt-0.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
                   <span className="inline-flex items-center gap-1.5">
                     <Mail size={12} /> {driver.email}
@@ -220,7 +220,7 @@ export default function AdminDriverDetailPage() {
                       </span>
                     )}
                     <div>
-                      <p className="text-sm font-semibold text-white">
+                      <p className="text-sm font-semibold text-strong">
                         {vehicle.make} {vehicle.model} · {vehicle.year}
                       </p>
                       <p className="mt-0.5 text-[11px] text-muted">
@@ -261,7 +261,7 @@ export default function AdminDriverDetailPage() {
                         <FileText size={18} />
                       </span>
                       <div className="min-w-0">
-                        <p className="text-sm font-semibold text-white">
+                        <p className="text-sm font-semibold text-strong">
                           {doc.label || DOCUMENT_TYPES.find((item) => item.id === doc.type)?.label || doc.type}
                         </p>
                         <p className="mt-0.5 text-[11px] text-muted">
@@ -286,7 +286,7 @@ export default function AdminDriverDetailPage() {
             ) : (
               <div className="rounded-xl border border-dashed border-line bg-ink-2 px-4 py-8 text-center">
                 <ShieldCheck size={24} className="mx-auto text-gold" />
-                <p className="mt-2 text-sm font-medium text-white">No documents uploaded</p>
+                <p className="mt-2 text-sm font-medium text-strong">No documents uploaded</p>
                 <p className="mt-1 text-xs text-muted">The driver must upload documents before approval.</p>
               </div>
             )}
@@ -297,7 +297,7 @@ export default function AdminDriverDetailPage() {
               title="Recent rides"
               description="Latest trips assigned to this driver."
               action={
-                <Link href="/admin/rides" className="text-xs font-semibold text-gold hover:text-gold-light">
+                <Link href="/admin/rides" className="text-xs font-semibold text-gold hover:text-gold-dark">
                   All rides
                 </Link>
               }
@@ -350,7 +350,7 @@ export default function AdminDriverDetailPage() {
                         <td className="px-4 py-3 font-mono text-[11px] text-gold">
                           {record.ride ? record.ride.slice(-6).toUpperCase() : "—"}
                         </td>
-                        <td className="px-4 py-3 text-white">{formatCurrency(record.fare)}</td>
+                        <td className="px-4 py-3 text-strong">{formatCurrency(record.fare)}</td>
                         <td className="px-4 py-3 text-muted">{record.rate}%</td>
                         <td className="px-4 py-3 font-semibold text-gold">
                           −{formatCurrency(record.commissionAmount)}
@@ -378,7 +378,7 @@ export default function AdminDriverDetailPage() {
                 {reviews.map((review) => (
                   <div key={review.id} className="rounded-xl border border-line bg-ink-2 p-3.5">
                     <div className="flex items-center justify-between gap-3">
-                      <p className="text-sm font-semibold text-white">{review.passenger}</p>
+                      <p className="text-sm font-semibold text-strong">{review.passenger}</p>
                       <Rating value={review.rating} showValue={false} size={12} />
                     </div>
                     {review.comment ? (
@@ -394,7 +394,7 @@ export default function AdminDriverDetailPage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <ShieldCheck size={16} className="text-gold" /> Verification
             </h3>
             <dl className="mt-4 grid gap-4">
@@ -415,7 +415,7 @@ export default function AdminDriverDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Wallet size={16} className="text-gold" /> Wallet
             </h3>
             <div className="mt-3 rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3">
@@ -430,11 +430,11 @@ export default function AdminDriverDetailPage() {
             <dl className="mt-3 space-y-2 text-xs">
               <div className="flex justify-between gap-3">
                 <dt className="text-muted">Lifetime commission</dt>
-                <dd className="font-semibold text-white">{formatCurrency(wallet.totalCommission || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(wallet.totalCommission || 0)}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-muted">Total top-ups</dt>
-                <dd className="font-semibold text-white">{formatCurrency(wallet.totalTopUps || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(wallet.totalTopUps || 0)}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-muted">Total earnings</dt>
@@ -447,7 +447,7 @@ export default function AdminDriverDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="font-display text-base font-semibold text-white">Recent wallet activity</h3>
+            <h3 className="font-display text-base font-semibold text-strong">Recent wallet activity</h3>
             {transactions.length ? (
               <ul className="mt-3 space-y-2.5">
                 {transactions.slice(0, 8).map((transaction) => {
@@ -455,7 +455,7 @@ export default function AdminDriverDetailPage() {
                   return (
                     <li key={transaction.id} className="flex items-start justify-between gap-3 text-xs">
                       <div className="min-w-0">
-                        <p className="font-medium capitalize text-white">{transaction.type.replace(/_/g, " ")}</p>
+                        <p className="font-medium capitalize text-strong">{transaction.type.replace(/_/g, " ")}</p>
                         <p className="truncate text-[10px] text-muted">{transaction.description || formatDate(transaction.createdAt)}</p>
                       </div>
                       <span className={`shrink-0 font-semibold ${credit ? "text-success" : "text-gold"}`}>
@@ -472,7 +472,7 @@ export default function AdminDriverDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <MessageSquare size={16} className="text-gold" /> Support
             </h3>
             <p className="mt-2 text-xs leading-relaxed text-muted">
@@ -526,7 +526,7 @@ export default function AdminDriverDetailPage() {
         }
       >
         {action === "approve" ? (
-          <p className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs leading-relaxed text-gold-light/90">
+          <p className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs leading-relaxed text-gold-dark/90">
             Approving marks all uploaded documents as verified and allows the driver to go online immediately.
           </p>
         ) : null}

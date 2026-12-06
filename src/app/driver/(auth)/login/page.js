@@ -22,9 +22,9 @@ export default function DriverLoginPage() {
             <Link href="/driver/register" className="link-gold">Apply now</Link>
           </p>
           <div className="rounded-xl border border-line bg-ink-2 px-4 py-3 text-center text-xs">
-            <Link href="/login" className="font-semibold text-gold hover:text-gold-light">Passenger sign in</Link>
+            <Link href="/login" className="font-semibold text-gold-dark hover:text-deep">Passenger sign in</Link>
             <span className="mx-2 text-line">·</span>
-            <Link href="/admin/login" className="text-muted hover:text-white">Administrator</Link>
+            <Link href="/admin/login" className="text-muted hover:text-strong">Administrator</Link>
           </div>
         </div>
       }

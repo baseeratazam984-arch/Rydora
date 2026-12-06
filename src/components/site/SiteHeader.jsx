@@ -36,7 +36,7 @@ export default function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={`rounded-lg px-3.5 py-2 text-sm font-medium transition ${
-                  active ? "bg-white/5 text-gold" : "text-muted hover:bg-white/5 hover:text-white"
+                  active ? "bg-ink-2 text-gold" : "text-muted hover:bg-ink-2 hover:text-strong"
                 }`}
               >
                 {item.label}
@@ -64,7 +64,7 @@ export default function SiteHeader() {
 
         <button
           type="button"
-          className="rounded-lg border border-line p-2 text-muted transition hover:text-white sm:hidden"
+          className="rounded-lg border border-line p-2 text-muted transition hover:text-strong sm:hidden"
           onClick={() => setOpen((current) => !current)}
           aria-label="Toggle menu"
           aria-expanded={open}
@@ -81,7 +81,7 @@ export default function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition hover:bg-white/5 hover:text-white"
+                className="rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition hover:bg-ink-2 hover:text-strong"
               >
                 {item.label}
               </Link>

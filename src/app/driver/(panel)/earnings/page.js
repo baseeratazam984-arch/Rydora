@@ -100,7 +100,7 @@ export default function DriverEarningsPage() {
               title="Commission breakdown"
               description="Latest commission records settled from your wallet."
               action={
-                <Link href="/driver/wallet" className="text-xs font-semibold text-gold hover:text-gold-light">
+                <Link href="/driver/wallet" className="text-xs font-semibold text-gold hover:text-gold-dark">
                   Open ledger
                 </Link>
               }
@@ -127,7 +127,7 @@ export default function DriverEarningsPage() {
                           <td className="px-4 py-3 font-mono text-[11px] text-gold">
                             {record.ride ? record.ride.slice(-6).toUpperCase() : "—"}
                           </td>
-                          <td className="px-4 py-3 text-white">{formatCurrency(record.fare)}</td>
+                          <td className="px-4 py-3 text-strong">{formatCurrency(record.fare)}</td>
                           <td className="px-4 py-3 text-muted">{record.rate}%</td>
                           <td className="px-4 py-3 font-semibold text-gold">−{formatCurrency(record.commissionAmount)}</td>
                           <td className="px-4 py-3">
@@ -184,12 +184,12 @@ export default function DriverEarningsPage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="font-display text-base font-semibold text-white">All-time summary</h3>
+            <h3 className="font-display text-base font-semibold text-strong">All-time summary</h3>
             <dl className="mt-4 space-y-3 text-xs">
               {RANGES.map((range) => (
                 <div key={range.key} className="flex items-center justify-between gap-3">
                   <dt className="text-muted">{range.label}</dt>
-                  <dd className="font-semibold text-white">
+                  <dd className="font-semibold text-strong">
                     {formatCurrency(summary[range.key]?.earning || 0)}
                     <span className="ml-1 font-normal text-muted">· {summary[range.key]?.rides || 0} rides</span>
                   </dd>
@@ -199,7 +199,7 @@ export default function DriverEarningsPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Wallet size={16} className="text-gold" /> Wallet snapshot
             </h3>
             <div className="mt-3 rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3">
@@ -211,15 +211,15 @@ export default function DriverEarningsPage() {
             <dl className="mt-3 space-y-2 text-xs">
               <div className="flex justify-between gap-3">
                 <dt className="text-muted">Pending commission</dt>
-                <dd className="font-semibold text-white">{formatCurrency(wallet.pendingCommission || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(wallet.pendingCommission || 0)}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-muted">Lifetime commission</dt>
-                <dd className="font-semibold text-white">{formatCurrency(wallet.totalCommission || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(wallet.totalCommission || 0)}</dd>
               </div>
               <div className="flex justify-between gap-3">
                 <dt className="text-muted">Total top-ups</dt>
-                <dd className="font-semibold text-white">{formatCurrency(wallet.totalTopUps || 0)}</dd>
+                <dd className="font-semibold text-strong">{formatCurrency(wallet.totalTopUps || 0)}</dd>
               </div>
             </dl>
             <div className="mt-4 grid grid-cols-2 gap-2">
@@ -233,7 +233,7 @@ export default function DriverEarningsPage() {
           </div>
 
           <div className="rounded-xl border border-line bg-ink-2 p-4 text-[11px] leading-relaxed text-muted">
-            <p className="font-semibold text-white">How earnings work</p>
+            <p className="font-semibold text-strong">How earnings work</p>
             <p className="mt-1">
               You collect the full fare in cash. RYDORA deducts a flat 10% commission from your wallet, so your net
               earning is fare minus commission.

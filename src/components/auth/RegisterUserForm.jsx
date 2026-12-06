@@ -99,7 +99,7 @@ export default function RegisterUserForm() {
         <button
           type="button"
           onClick={() => setShow((current) => !current)}
-          className="absolute right-3 top-[38px] rounded-md p-1.5 text-muted transition hover:text-white"
+          className="absolute right-3 top-[38px] rounded-md p-1.5 text-muted transition hover:text-strong"
           aria-label={show ? "Hide password" : "Show password"}
         >
           {show ? <EyeOff size={16} /> : <Eye size={16} />}
@@ -119,8 +119,8 @@ export default function RegisterUserForm() {
         label={
           <>
             I agree to the{" "}
-            <Link href="/about#terms" className="text-gold hover:text-gold-light">terms of use</Link> and{" "}
-            <Link href="/about#privacy" className="text-gold hover:text-gold-light">privacy policy</Link>.
+            <Link href="/about#terms" className="text-gold-dark hover:text-deep">terms of use</Link> and{" "}
+            <Link href="/about#privacy" className="text-gold-dark hover:text-deep">privacy policy</Link>.
           </>
         }
         checked={agree}

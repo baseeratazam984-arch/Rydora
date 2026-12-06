@@ -98,7 +98,7 @@ export default function AdminWalletPage() {
             title="Highest wallet balances"
             description="Drivers holding the largest available balances."
             action={
-              <Link href="/admin/drivers" className="text-xs font-semibold text-gold hover:text-gold-light">
+              <Link href="/admin/drivers" className="text-xs font-semibold text-gold hover:text-gold-dark">
                 All drivers
               </Link>
             }
@@ -117,7 +117,7 @@ export default function AdminWalletPage() {
                     <div className="min-w-0">
                       <Link
                         href={`/admin/drivers/${wallet.driver?.id}`}
-                        className="block truncate text-sm font-semibold text-white hover:text-gold"
+                        className="block truncate text-sm font-semibold text-strong hover:text-gold"
                       >
                         {wallet.driver?.name || "Driver"}
                       </Link>
@@ -149,7 +149,7 @@ export default function AdminWalletPage() {
             action={
               <Link
                 href="/admin/wallet/topups"
-                className="text-xs font-semibold text-gold hover:text-gold-light"
+                className="text-xs font-semibold text-gold hover:text-gold-dark"
               >
                 Open queue
               </Link>
@@ -165,7 +165,7 @@ export default function AdminWalletPage() {
               {recentTopUps.map((request) => (
                 <li key={request.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-semibold text-white">
+                    <p className="truncate text-sm font-semibold text-strong">
                       {request.driver?.name || "Driver"}
                     </p>
                     <p className="truncate text-[11px] text-muted">
@@ -231,12 +231,12 @@ export default function AdminWalletPage() {
                 {recentTransactions.map((transaction) => {
                   const credit = transaction.direction === "credit";
                   return (
-                    <tr key={String(transaction._id || transaction.id)} className="transition hover:bg-white/[0.03]">
+                    <tr key={String(transaction._id || transaction.id)} className="transition hover:bg-ink-2">
                       <td className="px-4 py-3">
                         {transaction.driver?.name ? (
                           <Link
                             href={`/admin/drivers/${transaction.driver._id || transaction.driver.id}`}
-                            className="font-semibold text-white hover:text-gold"
+                            className="font-semibold text-strong hover:text-gold"
                           >
                             {transaction.driver.name}
                           </Link>

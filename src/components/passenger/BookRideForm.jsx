@@ -235,7 +235,7 @@ export default function BookRideForm() {
         <div className="space-y-5">
           <div className="card-surface p-5">
             <div className="mb-4 flex items-center justify-between gap-3">
-              <h2 className="font-display text-base font-semibold text-white">Your route</h2>
+              <h2 className="font-display text-base font-semibold text-strong">Your route</h2>
               <button
                 type="button"
                 onClick={swap}
@@ -282,7 +282,7 @@ export default function BookRideForm() {
           </div>
 
           <div className="card-surface p-5">
-            <h2 className="font-display text-base font-semibold text-white">Choose your ride</h2>
+            <h2 className="font-display text-base font-semibold text-strong">Choose your ride</h2>
             <p className="mt-1 text-xs text-muted">Vehicle type affects the suggested fare and available drivers.</p>
 
             <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
@@ -309,7 +309,7 @@ export default function BookRideForm() {
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="flex items-center justify-between gap-2">
-                        <span className="text-sm font-semibold text-white">{category.name}</span>
+                        <span className="text-sm font-semibold text-strong">{category.name}</span>
                         {active ? <CheckCircle2 size={15} className="text-gold" /> : null}
                       </span>
                       <span className="mt-0.5 block text-[11px] text-muted">{category.description}</span>
@@ -326,7 +326,7 @@ export default function BookRideForm() {
           <div className="card-surface p-5">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
-                <h2 className="font-display text-base font-semibold text-white">Name your fare</h2>
+                <h2 className="font-display text-base font-semibold text-strong">Name your fare</h2>
                 <p className="mt-1 text-xs text-muted">
                   Offer what feels fair. Drivers can accept it or send a counteroffer.
                 </p>
@@ -426,44 +426,44 @@ export default function BookRideForm() {
           </div>
 
           <div className="card-surface p-5">
-            <h2 className="font-display text-base font-semibold text-white">Fare summary</h2>
+            <h2 className="font-display text-base font-semibold text-strong">Fare summary</h2>
             {fare ? (
               <>
                 <div className="mt-4 grid grid-cols-2 gap-3">
                   <div className="rounded-xl border border-line bg-ink-2 px-3 py-2.5">
                     <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Distance</p>
-                    <p className="mt-0.5 text-sm font-semibold text-white">{formatDistance(routeInfo.distanceKm)}</p>
+                    <p className="mt-0.5 text-sm font-semibold text-strong">{formatDistance(routeInfo.distanceKm)}</p>
                   </div>
                   <div className="rounded-xl border border-line bg-ink-2 px-3 py-2.5">
                     <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Duration</p>
-                    <p className="mt-0.5 text-sm font-semibold text-white">{formatDuration(routeInfo.durationMin)}</p>
+                    <p className="mt-0.5 text-sm font-semibold text-strong">{formatDuration(routeInfo.durationMin)}</p>
                   </div>
                 </div>
 
                 <dl className="mt-4 space-y-2 text-xs">
                   <div className="flex justify-between gap-3">
                     <dt className="text-muted">Base fare</dt>
-                    <dd className="text-white">{formatCurrency(fare.breakdown.base, currency)}</dd>
+                    <dd className="text-strong">{formatCurrency(fare.breakdown.base, currency)}</dd>
                   </div>
                   <div className="flex justify-between gap-3">
                     <dt className="text-muted">Distance</dt>
-                    <dd className="text-white">{formatCurrency(fare.breakdown.distance, currency)}</dd>
+                    <dd className="text-strong">{formatCurrency(fare.breakdown.distance, currency)}</dd>
                   </div>
                   <div className="flex justify-between gap-3">
                     <dt className="text-muted">Time</dt>
-                    <dd className="text-white">{formatCurrency(fare.breakdown.time, currency)}</dd>
+                    <dd className="text-strong">{formatCurrency(fare.breakdown.time, currency)}</dd>
                   </div>
                   <div className="flex justify-between gap-3">
                     <dt className="text-muted">Vehicle multiplier</dt>
-                    <dd className="text-white">×{fare.breakdown.multiplier}</dd>
+                    <dd className="text-strong">×{fare.breakdown.multiplier}</dd>
                   </div>
                   <div className="flex justify-between gap-3 border-t border-line pt-2">
-                    <dt className="font-semibold text-white">Suggested fare</dt>
+                    <dt className="font-semibold text-strong">Suggested fare</dt>
                     <dd className="font-semibold text-gold">{formatCurrency(fare.suggestedFare, currency)}</dd>
                   </div>
                   <div className="flex justify-between gap-3">
                     <dt className="text-muted">Your offer</dt>
-                    <dd className="font-semibold text-white">{formatCurrency(offerValue || 0, currency)}</dd>
+                    <dd className="font-semibold text-strong">{formatCurrency(offerValue || 0, currency)}</dd>
                   </div>
                 </dl>
 
@@ -488,7 +488,7 @@ export default function BookRideForm() {
             ) : (
               <div className="mt-4 rounded-xl border border-dashed border-line bg-ink-2 px-4 py-8 text-center">
                 <MapPin size={22} className="mx-auto text-gold" />
-                <p className="mt-2 text-sm font-medium text-white">Choose your route first</p>
+                <p className="mt-2 text-sm font-medium text-strong">Choose your route first</p>
                 <p className="mt-1 text-xs text-muted">
                   We will calculate distance, duration and a suggested fare automatically.
                 </p>

@@ -66,7 +66,7 @@ export default function DriverTopUpsPage() {
         </div>
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Requests submitted</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">{requests.length}</p>
+          <p className="mt-1 font-display text-lg font-semibold text-strong">{requests.length}</p>
         </div>
       </div>
 
@@ -96,7 +96,7 @@ export default function DriverTopUpsPage() {
                       <p className="font-mono text-[11px] text-gold">{request.requestNumber}</p>
                       <TopUpStatusPill status={request.status} />
                     </div>
-                    <p className="mt-1 font-display text-lg font-semibold text-white">
+                    <p className="mt-1 font-display text-lg font-semibold text-strong">
                       {formatCurrency(request.amount)}
                       <span className="ml-2 text-xs font-normal text-muted">{request.method}</span>
                     </p>
@@ -127,7 +127,7 @@ export default function DriverTopUpsPage() {
                 </div>
 
                 {request.note ? (
-                  <p className="mt-2 rounded-lg bg-white/[0.03] px-2.5 py-2 text-[11px] text-muted">
+                  <p className="mt-2 rounded-lg bg-ink-2 px-2.5 py-2 text-[11px] text-muted">
                     Your note: {request.note}
                   </p>
                 ) : null}
@@ -137,7 +137,7 @@ export default function DriverTopUpsPage() {
                   </p>
                 ) : null}
                 {request.status === "pending" ? (
-                  <p className="mt-2 rounded-lg border border-gold/20 bg-gold/[0.05] px-2.5 py-2 text-[11px] text-gold-light/90">
+                  <p className="mt-2 rounded-lg border border-gold/20 bg-gold/[0.05] px-2.5 py-2 text-[11px] text-gold-dark/90">
                     Awaiting manual verification. Your wallet will be credited as soon as an administrator approves
                     the transfer.
                   </p>

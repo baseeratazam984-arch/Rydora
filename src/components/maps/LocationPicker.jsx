@@ -126,14 +126,14 @@ export default function LocationPicker({
             <MapPin size={16} />
           </span>
           <div className="min-w-0 flex-1">
-            <p className="truncate text-sm font-semibold text-white">{value.label || "Pinned location"}</p>
+            <p className="truncate text-sm font-semibold text-strong">{value.label || "Pinned location"}</p>
             <p className="mt-0.5 line-clamp-2 text-xs text-muted">{value.address || `${value.lat.toFixed(5)}, ${value.lng.toFixed(5)}`}</p>
             <div className="mt-2 flex items-center gap-2">
-              <button type="button" onClick={() => setShowMap((current) => !current)} className="text-[11px] font-semibold text-gold hover:text-gold-light">
+              <button type="button" onClick={() => setShowMap((current) => !current)} className="text-[11px] font-semibold text-gold hover:text-gold-dark">
                 {showMap ? "Hide map" : "Adjust on map"}
               </button>
               <span className="text-line">·</span>
-              <button type="button" onClick={useCurrent} className="text-[11px] font-semibold text-muted hover:text-white">
+              <button type="button" onClick={useCurrent} className="text-[11px] font-semibold text-muted hover:text-strong">
                 Use my location
               </button>
             </div>
@@ -144,7 +144,7 @@ export default function LocationPicker({
               onChange?.(null);
               setShowMap(false);
             }}
-            className="rounded-lg p-1.5 text-muted transition hover:bg-white/5 hover:text-error"
+            className="rounded-lg p-1.5 text-muted transition hover:bg-ink-2 hover:text-error"
             aria-label={`Clear ${label}`}
           >
             <X size={15} />
@@ -165,24 +165,24 @@ export default function LocationPicker({
             {searching ? (
               <Loader2 size={15} className="absolute right-3.5 top-1/2 -translate-y-1/2 animate-spin text-gold" />
             ) : query ? (
-              <button type="button" onClick={() => setQuery("")} className="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-muted hover:text-white" aria-label="Clear search">
+              <button type="button" onClick={() => setQuery("")} className="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-muted hover:text-strong" aria-label="Clear search">
                 <X size={14} />
               </button>
             ) : null}
 
             {open && (results.length > 0 || (!searching && query.trim().length >= 2)) ? (
-              <div className="absolute left-0 right-0 top-full z-30 mt-2 max-h-72 overflow-y-auto rounded-xl border border-line bg-card p-1.5 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)]">
+              <div className="absolute left-0 right-0 top-full z-30 mt-2 max-h-72 overflow-y-auto rounded-xl border border-line bg-card p-1.5 shadow-[0_24px_60px_-20px_rgba(22,78,99,0.16)]">
                 {results.length ? (
                   results.map((place) => (
                     <button
                       key={place.id || `${place.lat},${place.lng}`}
                       type="button"
                       onClick={() => select(place)}
-                      className="flex w-full items-start gap-2.5 rounded-lg px-3 py-2.5 text-left transition hover:bg-white/5"
+                      className="flex w-full items-start gap-2.5 rounded-lg px-3 py-2.5 text-left transition hover:bg-ink-2"
                     >
                       <MapPin size={15} className="mt-0.5 shrink-0 text-gold" />
                       <span className="min-w-0">
-                        <span className="block truncate text-sm font-medium text-white">{place.label}</span>
+                        <span className="block truncate text-sm font-medium text-strong">{place.label}</span>
                         <span className="mt-0.5 block line-clamp-1 text-xs text-muted">{place.address}</span>
                       </span>
                     </button>

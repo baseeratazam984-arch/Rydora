@@ -143,7 +143,7 @@ export default function DriverVerificationPage() {
               ))}
             </div>
 
-            <div className="mt-4 rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3 text-[11px] leading-relaxed text-gold-light/90">
+            <div className="mt-4 rounded-xl border border-gold/25 bg-gold/[0.06] px-3.5 py-3 text-[11px] leading-relaxed text-gold-dark/90">
               <p className="flex items-center gap-1.5 font-semibold text-gold">
                 <Upload size={13} /> Before you submit
               </p>
@@ -182,7 +182,7 @@ export default function DriverVerificationPage() {
                         <FileText size={18} />
                       </span>
                       <div className="min-w-0">
-                        <p className="text-sm font-semibold text-white">
+                        <p className="text-sm font-semibold text-strong">
                           {doc.label || DOCUMENT_TYPES.find((item) => item.id === doc.type)?.label || doc.type}
                         </p>
                         <p className="mt-0.5 text-[11px] text-muted">
@@ -207,7 +207,7 @@ export default function DriverVerificationPage() {
             ) : (
               <div className="rounded-xl border border-dashed border-line bg-ink-2 px-4 py-8 text-center">
                 <FileCheck2 size={24} className="mx-auto text-gold" />
-                <p className="mt-2 text-sm font-medium text-white">No documents uploaded</p>
+                <p className="mt-2 text-sm font-medium text-strong">No documents uploaded</p>
                 <p className="mt-1 text-xs text-muted">Use the form above to upload your required documents.</p>
               </div>
             )}
@@ -216,7 +216,7 @@ export default function DriverVerificationPage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="font-display text-base font-semibold text-white">Application summary</h3>
+            <h3 className="font-display text-base font-semibold text-strong">Application summary</h3>
             <dl className="mt-4 grid gap-4">
               <KeyValue label="Verification status" value={<VerificationPill status={status} />} />
               <KeyValue label="Submitted" value={account?.submittedAt ? formatDateTime(account.submittedAt) : "—"} />
@@ -236,7 +236,7 @@ export default function DriverVerificationPage() {
           </div>
 
           <div className="rounded-xl border border-line bg-ink-2 p-4 text-[11px] leading-relaxed text-muted">
-            <p className="flex items-center gap-1.5 font-semibold text-white">
+            <p className="flex items-center gap-1.5 font-semibold text-strong">
               <AlertTriangle size={13} className="text-gold" /> Why verification matters
             </p>
             <p className="mt-1">

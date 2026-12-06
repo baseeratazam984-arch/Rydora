@@ -12,6 +12,7 @@ import { connectDB } from "./db.js";
 import User from "./models/User.js";
 import Driver from "./models/Driver.js";
 import Admin from "./models/Admin.js";
+import "./models/Vehicle.js"; // register the model so `.populate("vehicle")` works in production route bundles
 
 const MODELS = { user: User, driver: Driver, admin: Admin };
 

@@ -128,7 +128,7 @@ export default function AdminContactsPage() {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <p className="font-semibold text-white">{message.name}</p>
+                      <p className="font-semibold text-strong">{message.name}</p>
                       <StatusPill
                         tone={
                           message.status === "resolved"
@@ -196,7 +196,7 @@ export default function AdminContactsPage() {
                   </div>
                 </div>
 
-                <p className="mt-3 whitespace-pre-wrap break-words rounded-xl border border-line bg-ink-2 px-3.5 py-3 text-sm leading-relaxed text-white/85">
+                <p className="mt-3 whitespace-pre-wrap break-words rounded-xl border border-line bg-ink-2 px-3.5 py-3 text-sm leading-relaxed text-strong/85">
                   {message.message}
                 </p>
               </div>

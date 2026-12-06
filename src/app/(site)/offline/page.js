@@ -9,7 +9,7 @@ export default function OfflinePage() {
       <span className="grid h-16 w-16 place-items-center rounded-2xl border border-line bg-card text-gold">
         <WifiOff size={28} />
       </span>
-      <h1 className="mt-5 font-display text-2xl font-bold text-white">You are offline</h1>
+      <h1 className="mt-5 font-display text-2xl font-bold text-strong">You are offline</h1>
       <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">
         RYDORA needs a connection for live rides, fares and wallet updates. Your public pages are still available
         from cache.

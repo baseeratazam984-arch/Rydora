@@ -94,7 +94,7 @@ export default function AvailabilityToggle({ onChanged, compact = false }) {
           <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
             <Power size={13} className={online ? "text-success" : "text-muted"} /> Availability
           </p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">
+          <p className="mt-1 font-display text-lg font-semibold text-strong">
             {online ? "You are online" : "You are offline"}
           </p>
           <p className="mt-0.5 text-xs leading-relaxed text-muted">
@@ -107,7 +107,7 @@ export default function AvailabilityToggle({ onChanged, compact = false }) {
       </div>
 
       {!approved ? (
-        <div className="mt-3 flex items-start gap-2 rounded-xl border border-gold/25 bg-gold/[0.07] px-3 py-2.5 text-[11px] leading-relaxed text-gold-light">
+        <div className="mt-3 flex items-start gap-2 rounded-xl border border-gold/25 bg-gold/[0.07] px-3 py-2.5 text-[11px] leading-relaxed text-gold-dark">
           <TriangleAlert size={14} className="mt-0.5 shrink-0" />
           Your documents are {account?.verificationStatus || "pending"} review. You cannot go online until an
           administrator approves them.

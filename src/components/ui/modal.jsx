@@ -43,23 +43,23 @@ export function Modal({
         type="button"
         aria-label="Close dialog"
         onClick={() => (closeOnBackdrop ? onClose?.() : null)}
-        className="absolute inset-0 bg-black/70 backdrop-blur-sm"
+        className="absolute inset-0 bg-deep/40 backdrop-blur-sm"
       />
       <div
         role="dialog"
         aria-modal="true"
         aria-label={typeof title === "string" ? title : "Dialog"}
-        className={`animate-fade-up relative flex max-h-[92dvh] w-full ${SIZES[size] || SIZES.md} flex-col overflow-hidden rounded-t-3xl border border-line bg-card shadow-[0_40px_120px_-30px_rgba(0,0,0,0.95)] sm:rounded-3xl`}
+        className={`animate-fade-up relative flex max-h-[92dvh] w-full ${SIZES[size] || SIZES.md} flex-col overflow-hidden rounded-t-3xl border border-line bg-card shadow-[0_40px_120px_-30px_rgba(22,78,99,0.18)] sm:rounded-3xl`}
       >
         <div className="flex items-start justify-between gap-4 border-b border-line px-5 py-4 sm:px-6">
           <div className="min-w-0">
-            {title ? <h2 className="font-display text-lg font-semibold text-white">{title}</h2> : null}
+            {title ? <h2 className="font-display text-lg font-semibold text-strong">{title}</h2> : null}
             {description ? <p className="mt-1 text-sm text-muted">{description}</p> : null}
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-lg p-2 text-muted transition hover:bg-white/5 hover:text-white"
+            className="rounded-lg p-2 text-muted transition hover:bg-ink-2 hover:text-strong"
             aria-label="Close"
           >
             <X size={18} />

@@ -171,11 +171,11 @@ export default function DriverProfilePage() {
             <div className="mb-5 flex flex-wrap items-center gap-4">
               <Avatar src={form.profileImage} name={form.name || account?.name} size="2xl" ring />
               <div className="min-w-0">
-                <p className="font-display text-lg font-semibold text-white">{account?.name || "Driver"}</p>
+                <p className="font-display text-lg font-semibold text-strong">{account?.name || "Driver"}</p>
                 <p className="text-xs text-muted">{account?.email}</p>
                 <div className="mt-1.5 flex items-center gap-2 text-xs text-muted">
                   <Star size={12} className="fill-gold text-gold" />
-                  <span className="font-semibold text-white">{(account?.rating?.average || 5).toFixed(1)}</span>
+                  <span className="font-semibold text-strong">{(account?.rating?.average || 5).toFixed(1)}</span>
                   <span>· {account?.completedRides || 0} completed rides</span>
                 </div>
               </div>
@@ -354,7 +354,7 @@ export default function DriverProfilePage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Car size={16} className="text-gold" /> Vehicle summary
             </h3>
             {account?.vehicle ? (
@@ -386,7 +386,7 @@ export default function DriverProfilePage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <ShieldCheck size={16} className="text-gold" /> Account
             </h3>
             <dl className="mt-3 grid gap-3">
@@ -401,7 +401,7 @@ export default function DriverProfilePage() {
           </div>
 
           <div className="rounded-xl border border-line bg-ink-2 p-4 text-[11px] leading-relaxed text-muted">
-            <p className="font-semibold text-white">Profile tips</p>
+            <p className="font-semibold text-strong">Profile tips</p>
             <ul className="mt-1.5 list-disc space-y-1 pl-4">
               <li>Use a clear, recent profile photo so passengers recognise you.</li>
               <li>Keep your phone number current — passengers may call about pickup.</li>

@@ -100,7 +100,7 @@ export default function FileUpload({
           ) : (
             <>
               <Upload size={22} className="text-gold" />
-              <span className="text-sm font-semibold text-white">Click to upload</span>
+              <span className="text-sm font-semibold text-strong">Click to upload</span>
               <span className="text-xs text-muted">{hint || `PNG, JPG or PDF up to ${maxSizeMb} MB`}</span>
             </>
           )}

@@ -202,7 +202,7 @@ export default function FindDriversPage() {
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap items-center justify-between gap-2">
-                          <p className="truncate text-sm font-semibold text-white">{driver.name}</p>
+                          <p className="truncate text-sm font-semibold text-strong">{driver.name}</p>
                           <OnlinePill online={driver.isOnline} />
                         </div>
                         <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted">
@@ -222,7 +222,7 @@ export default function FindDriversPage() {
                     </div>
 
                     <div className="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-line-soft bg-ink-2 px-3 py-2.5">
-                      <div className="flex items-center gap-2 text-xs text-white">
+                      <div className="flex items-center gap-2 text-xs text-strong">
                         <span className="grid h-8 w-8 place-items-center rounded-lg border border-gold/20 bg-gold/10 text-gold">
                           <Icon size={15} />
                         </span>

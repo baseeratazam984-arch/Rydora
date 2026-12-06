@@ -83,7 +83,7 @@ export function Checkbox({ label, error, className = "", ...props }) {
     <label className={`flex cursor-pointer items-start gap-2.5 text-sm text-muted ${className}`}>
       <input
         type="checkbox"
-        className="mt-0.5 h-4 w-4 shrink-0 accent-[#d6a84f]"
+        className="mt-0.5 h-4 w-4 shrink-0 accent-[#00BFA6]"
         {...props}
       />
       <span>

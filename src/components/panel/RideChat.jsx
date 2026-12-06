@@ -76,7 +76,7 @@ export default function RideChat({ rideId, role, socket, initialMessages = [], d
   return (
     <div className="card-surface flex flex-col overflow-hidden">
       <div className="flex items-center justify-between gap-3 border-b border-line px-4 py-3">
-        <h3 className="flex items-center gap-2 text-sm font-semibold text-white">
+        <h3 className="flex items-center gap-2 text-sm font-semibold text-strong">
           <MessageSquare size={16} className="text-gold" /> Ride chat
         </h3>
         <span className="text-[11px] text-muted">{peerLabel}</span>
@@ -91,12 +91,12 @@ export default function RideChat({ rideId, role, socket, initialMessages = [], d
                 <div
                   className={`max-w-[82%] rounded-2xl px-3 py-2 text-[13px] leading-relaxed ${
                     own
-                      ? "rounded-br-sm bg-gold text-[#141008]"
-                      : "rounded-bl-sm border border-line bg-ink-2 text-white/90"
+                      ? "rounded-br-sm bg-gold text-[#04332E]"
+                      : "rounded-bl-sm border border-line bg-ink-2 text-strong/90"
                   }`}
                 >
                   <p className="whitespace-pre-wrap break-words">{message.text}</p>
-                  <p className={`mt-1 text-[10px] ${own ? "text-[#141008]/60" : "text-muted/70"}`}>
+                  <p className={`mt-1 text-[10px] ${own ? "text-[#04332E]/60" : "text-muted/70"}`}>
                     {timeAgo(message.at)}
                   </p>
                 </div>

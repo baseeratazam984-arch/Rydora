@@ -29,7 +29,7 @@ export default function Avatar({
         />
       ) : (
         <span
-          className={`${dimension} grid place-items-center rounded-full border border-gold/25 bg-gradient-to-br from-gold/25 to-gold/5 font-display font-bold text-gold-light ${ring ? "ring-2 ring-gold/60 ring-offset-2 ring-offset-ink" : ""}`}
+          className={`${dimension} grid place-items-center rounded-full border border-gold/25 bg-gradient-to-br from-gold/25 to-gold/5 font-display font-bold text-gold-dark ${ring ? "ring-2 ring-gold/60 ring-offset-2 ring-offset-ink" : ""}`}
           aria-label={name || "Avatar"}
         >
           {initials(name) || "R"}

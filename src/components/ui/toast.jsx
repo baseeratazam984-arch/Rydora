@@ -76,21 +76,21 @@ export function ToastProvider({ children }) {
                   <div
                     key={item.id}
                     role="status"
-                    className={`animate-slide-in pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded-2xl border ${tone.ring} bg-card/95 px-4 py-3.5 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)] backdrop-blur`}
+                    className={`animate-slide-in pointer-events-auto flex w-full max-w-sm items-start gap-3 rounded-2xl border ${tone.ring} bg-card/95 px-4 py-3.5 shadow-[0_24px_60px_-20px_rgba(22,78,99,0.16)] backdrop-blur`}
                   >
                     <Icon size={19} className={`mt-0.5 shrink-0 ${tone.iconClass}`} />
                     <div className="min-w-0 flex-1">
                       {item.title ? (
-                        <p className="text-sm font-semibold text-white">{item.title}</p>
+                        <p className="text-sm font-semibold text-strong">{item.title}</p>
                       ) : null}
-                      <p className={`text-sm ${item.title ? "mt-0.5 text-muted" : "text-white/90"}`}>
+                      <p className={`text-sm ${item.title ? "mt-0.5 text-muted" : "text-strong/90"}`}>
                         {item.message}
                       </p>
                     </div>
                     <button
                       type="button"
                       onClick={() => dismiss(item.id)}
-                      className="rounded-md p-1 text-muted transition hover:bg-white/5 hover:text-white"
+                      className="rounded-md p-1 text-muted transition hover:bg-ink-2 hover:text-strong"
                       aria-label="Dismiss notification"
                     >
                       <X size={14} />

@@ -32,11 +32,12 @@ export const metadata = {
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    statusBarStyle: "black-translucent",
+    statusBarStyle: "default",
     title: "RYDORA",
   },
   icons: {
     icon: [
+      { url: "/favicon.svg", sizes: "any", type: "image/svg+xml" },
       { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
       { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
@@ -66,14 +67,14 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
-  themeColor: "#101010",
-  colorScheme: "dark",
+  themeColor: "#164e63",
+  colorScheme: "light",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${manrope.variable} ${sora.variable}`}>
-      <body className="min-h-dvh bg-ink text-white antialiased">
+      <body className="min-h-dvh bg-ink text-strong antialiased">
         <PwaProvider>
           <ToastProvider>{children}</ToastProvider>
         </PwaProvider>

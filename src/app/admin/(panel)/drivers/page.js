@@ -150,7 +150,7 @@ export default function AdminDriversPage() {
       <div className="mb-4 grid gap-3 sm:grid-cols-4">
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Matching drivers</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">{total}</p>
+          <p className="mt-1 font-display text-lg font-semibold text-strong">{total}</p>
         </div>
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Approved</p>
@@ -162,7 +162,7 @@ export default function AdminDriversPage() {
         </div>
         <div className="card-surface px-4 py-3">
           <p className="text-[10px] uppercase tracking-[0.14em] text-muted">Online in view</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">
+          <p className="mt-1 font-display text-lg font-semibold text-strong">
             {drivers.filter((driver) => driver.isOnline).length}
           </p>
         </div>
@@ -183,7 +183,7 @@ export default function AdminDriversPage() {
                   <Avatar src={driver.profileImage} name={driver.name} size="md" />
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <p className="truncate font-semibold text-white">{driver.name}</p>
+                      <p className="truncate font-semibold text-strong">{driver.name}</p>
                       <VerificationPill status={driver.verificationStatus} />
                       <OnlinePill online={driver.isOnline} />
                       {driver.status === "suspended" ? (
@@ -241,7 +241,7 @@ export default function AdminDriversPage() {
               ) : null}
 
               {driver.wallet?.pendingCommission > 0 ? (
-                <p className="mt-2 rounded-lg border border-gold/25 bg-gold/[0.06] px-2.5 py-2 text-[11px] text-gold-light/90">
+                <p className="mt-2 rounded-lg border border-gold/25 bg-gold/[0.06] px-2.5 py-2 text-[11px] text-gold-dark/90">
                   Pending commission debt: {formatCurrency(driver.wallet.pendingCommission)}
                 </p>
               ) : null}
@@ -293,7 +293,7 @@ export default function AdminDriversPage() {
         reasonPlaceholder="Shared with the driver and stored on the account."
       >
         {mode === "approve" ? (
-          <p className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs leading-relaxed text-gold-light/90">
+          <p className="rounded-xl border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs leading-relaxed text-gold-dark/90">
             Approving marks every uploaded document as verified and lets the driver go online. Make sure the
             documents match the vehicle and identity on file.
           </p>

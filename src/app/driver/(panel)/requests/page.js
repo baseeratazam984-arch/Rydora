@@ -76,7 +76,7 @@ export default function DriverRequestsPage() {
         />
         <div className="card-surface p-4">
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Wallet eligibility</p>
-          <p className="mt-1 font-display text-lg font-semibold text-white">
+          <p className="mt-1 font-display text-lg font-semibold text-strong">
             {formatCurrency(wallet?.balance || 0)}
           </p>
           <p className="mt-0.5 text-xs text-muted">
@@ -194,7 +194,7 @@ function RequestCard({ ride, onRespond }) {
         <div className="flex min-w-0 items-center gap-3">
           <Avatar src={ride.passenger?.profileImage} name={ride.passenger?.name} size="sm" />
           <div className="min-w-0">
-            <p className="truncate text-sm font-semibold text-white">{ride.passenger?.name || "Passenger"}</p>
+            <p className="truncate text-sm font-semibold text-strong">{ride.passenger?.name || "Passenger"}</p>
             <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-muted">
               <Rating value={ride.passenger?.rating?.average} showValue={false} size={10} />
               <span>{(ride.passenger?.rating?.average || 5).toFixed(1)}</span>
@@ -210,11 +210,11 @@ function RequestCard({ ride, onRespond }) {
       </div>
 
       <div className="mx-4 space-y-2 rounded-xl border border-line-soft bg-ink-2/60 px-3 py-2.5">
-        <p className="flex items-start gap-2 text-xs text-white/90">
+        <p className="flex items-start gap-2 text-xs text-strong/90">
           <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold-light" />
           <span className="min-w-0 truncate">{ride.pickup?.label || ride.pickup?.address || "Pickup"}</span>
         </p>
-        <p className="flex items-start gap-2 text-xs text-white/90">
+        <p className="flex items-start gap-2 text-xs text-strong/90">
           <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold" />
           <span className="min-w-0 truncate">{ride.destination?.label || ride.destination?.address || "Destination"}</span>
         </p>
@@ -223,15 +223,15 @@ function RequestCard({ ride, onRespond }) {
       <div className="grid grid-cols-4 gap-2 px-4 pt-3 text-center">
         <div>
           <p className="text-[10px] uppercase tracking-[0.08em] text-muted">To pickup</p>
-          <p className="mt-0.5 text-xs font-semibold text-white">{formatDistance(ride.distanceToPickupKm)}</p>
+          <p className="mt-0.5 text-xs font-semibold text-strong">{formatDistance(ride.distanceToPickupKm)}</p>
         </div>
         <div>
           <p className="text-[10px] uppercase tracking-[0.08em] text-muted">Trip</p>
-          <p className="mt-0.5 text-xs font-semibold text-white">{formatDistance(ride.distanceKm)}</p>
+          <p className="mt-0.5 text-xs font-semibold text-strong">{formatDistance(ride.distanceKm)}</p>
         </div>
         <div>
           <p className="text-[10px] uppercase tracking-[0.08em] text-muted">Duration</p>
-          <p className="mt-0.5 text-xs font-semibold text-white">{formatDuration(ride.durationMin)}</p>
+          <p className="mt-0.5 text-xs font-semibold text-strong">{formatDuration(ride.durationMin)}</p>
         </div>
         <div>
           <p className="text-[10px] uppercase tracking-[0.08em] text-muted">You keep</p>
@@ -240,7 +240,7 @@ function RequestCard({ ride, onRespond }) {
       </div>
 
       {ride.note ? (
-        <p className="mx-4 mt-3 rounded-lg bg-white/[0.03] px-2.5 py-2 text-[11px] leading-relaxed text-muted">
+        <p className="mx-4 mt-3 rounded-lg bg-ink-2 px-2.5 py-2 text-[11px] leading-relaxed text-muted">
           “{ride.note}”
         </p>
       ) : null}

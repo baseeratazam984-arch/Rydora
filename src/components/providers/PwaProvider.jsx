@@ -65,12 +65,12 @@ export function PwaProvider({ children }) {
     <PwaContext.Provider value={value}>
       {children}
       {value.canInstall ? (
-        <div className="fixed inset-x-4 bottom-4 z-[1000] mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-gold/30 bg-card/95 p-3.5 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.9)] backdrop-blur sm:left-auto sm:right-6 sm:mx-0">
+        <div className="fixed inset-x-4 bottom-4 z-[1000] mx-auto flex max-w-md items-center gap-3 rounded-2xl border border-gold/30 bg-card/95 p-3.5 shadow-[0_24px_60px_-20px_rgba(22,78,99,0.16)] backdrop-blur sm:left-auto sm:right-6 sm:mx-0">
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-gold/15 text-gold">
             <Smartphone size={20} />
           </span>
           <div className="min-w-0 flex-1">
-            <p className="text-sm font-semibold text-white">Install RYDORA</p>
+            <p className="text-sm font-semibold text-strong">Install RYDORA</p>
             <p className="text-xs text-muted">Faster access, full-screen and offline-ready.</p>
           </div>
           <button type="button" onClick={install} className="btn-gold btn-sm shrink-0">
@@ -79,7 +79,7 @@ export function PwaProvider({ children }) {
           <button
             type="button"
             onClick={value.dismiss}
-            className="rounded-lg p-1.5 text-muted hover:bg-white/5 hover:text-white"
+            className="rounded-lg p-1.5 text-muted hover:bg-ink-2 hover:text-strong"
             aria-label="Dismiss install prompt"
           >
             <X size={15} />

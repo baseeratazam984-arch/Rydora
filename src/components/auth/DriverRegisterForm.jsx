@@ -111,7 +111,7 @@ export default function DriverRegisterForm() {
         <div className="flex items-center gap-2.5">
           <span className="grid h-9 w-9 place-items-center rounded-lg bg-gold/10 text-gold"><UserPlus size={16} /></span>
           <div>
-            <h3 className="font-display text-sm font-semibold text-white">Driver account</h3>
+            <h3 className="font-display text-sm font-semibold text-strong">Driver account</h3>
             <p className="text-[11px] text-muted">Your personal and sign-in details.</p>
           </div>
         </div>
@@ -175,7 +175,7 @@ export default function DriverRegisterForm() {
         <div className="flex items-center gap-2.5">
           <span className="grid h-9 w-9 place-items-center rounded-lg bg-gold/10 text-gold"><Car size={16} /></span>
           <div>
-            <h3 className="font-display text-sm font-semibold text-white">Vehicle details</h3>
+            <h3 className="font-display text-sm font-semibold text-strong">Vehicle details</h3>
             <p className="text-[11px] text-muted">Requests are matched to your vehicle category.</p>
           </div>
         </div>
@@ -255,7 +255,7 @@ export default function DriverRegisterForm() {
         <div className="flex items-center gap-2.5">
           <span className="grid h-9 w-9 place-items-center rounded-lg bg-gold/10 text-gold"><FileCheck2 size={16} /></span>
           <div>
-            <h3 className="font-display text-sm font-semibold text-white">Verification documents</h3>
+            <h3 className="font-display text-sm font-semibold text-strong">Verification documents</h3>
             <p className="text-[11px] text-muted">JPG, PNG or PDF up to 5 MB each. Uploads are private.</p>
           </div>
         </div>
@@ -274,7 +274,7 @@ export default function DriverRegisterForm() {
           ))}
         </div>
         {missingRequired.length ? (
-          <p className="rounded-lg border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs text-gold-light">
+          <p className="rounded-lg border border-gold/25 bg-gold/[0.06] px-3 py-2.5 text-xs text-gold-dark">
             Missing required documents: {missingRequired.map((doc) => doc.label).join(", ")}. You can also add them
             later from your verification page, but approval requires them.
           </p>
@@ -285,7 +285,7 @@ export default function DriverRegisterForm() {
         label={
           <>
             I confirm the information and documents are accurate, and I accept the{" "}
-            <Link href="/about#terms" className="text-gold hover:text-gold-light">driver terms</Link> and the flat
+            <Link href="/about#terms" className="text-gold-dark hover:text-deep">driver terms</Link> and the flat
             platform commission shown in the driver wallet.
           </>
         }

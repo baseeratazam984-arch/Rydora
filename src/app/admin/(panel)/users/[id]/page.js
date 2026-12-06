@@ -115,7 +115,7 @@ export default function AdminUserDetailPage() {
             <div className="flex flex-wrap items-center gap-4">
               <Avatar src={user.profileImage} name={user.name} size="2xl" ring />
               <div className="min-w-0 flex-1">
-                <h2 className="font-display text-xl font-semibold text-white">{user.name}</h2>
+                <h2 className="font-display text-xl font-semibold text-strong">{user.name}</h2>
                 <p className="mt-0.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted">
                   <span className="inline-flex items-center gap-1.5">
                     <Mail size={12} /> {user.email}
@@ -134,7 +134,7 @@ export default function AdminUserDetailPage() {
             <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
               <div className="rounded-xl border border-line bg-ink-2 px-3 py-2.5">
                 <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Rides</p>
-                <p className="mt-0.5 text-lg font-semibold text-white">{user.stats?.rides || 0}</p>
+                <p className="mt-0.5 text-lg font-semibold text-strong">{user.stats?.rides || 0}</p>
               </div>
               <div className="rounded-xl border border-line bg-ink-2 px-3 py-2.5">
                 <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Completed</p>
@@ -146,7 +146,7 @@ export default function AdminUserDetailPage() {
               </div>
               <div className="rounded-xl border border-line bg-ink-2 px-3 py-2.5">
                 <p className="text-[10px] uppercase tracking-[0.12em] text-muted">Account</p>
-                <p className="mt-0.5 text-lg font-semibold capitalize text-white">{user.status}</p>
+                <p className="mt-0.5 text-lg font-semibold capitalize text-strong">{user.status}</p>
               </div>
             </div>
           </div>
@@ -156,7 +156,7 @@ export default function AdminUserDetailPage() {
               title="Recent rides"
               description="Latest 20 trips requested by this passenger."
               action={
-                <Link href="/admin/rides" className="text-xs font-semibold text-gold hover:text-gold-light">
+                <Link href="/admin/rides" className="text-xs font-semibold text-gold hover:text-gold-dark">
                   All rides
                 </Link>
               }
@@ -184,7 +184,7 @@ export default function AdminUserDetailPage() {
 
         <aside className="space-y-5">
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <ShieldAlert size={16} className="text-gold" /> Account details
             </h3>
             <dl className="mt-4 grid gap-4">
@@ -201,7 +201,7 @@ export default function AdminUserDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <CalendarDays size={16} className="text-gold" /> Moderation
             </h3>
             <p className="mt-2 text-xs leading-relaxed text-muted">
@@ -219,13 +219,13 @@ export default function AdminUserDetailPage() {
           </div>
 
           <div className="card-surface p-5">
-            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-white">
+            <h3 className="flex items-center gap-2 font-display text-base font-semibold text-strong">
               <Wallet size={16} className="text-gold" /> Spend summary
             </h3>
             <dl className="mt-3 space-y-2.5 text-xs">
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Completed rides</dt>
-                <dd className="font-semibold text-white">{user.stats?.completed || 0}</dd>
+                <dd className="font-semibold text-strong">{user.stats?.completed || 0}</dd>
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Total spent</dt>
@@ -233,7 +233,7 @@ export default function AdminUserDetailPage() {
               </div>
               <div className="flex items-center justify-between gap-3">
                 <dt className="text-muted">Average fare</dt>
-                <dd className="font-semibold text-white">
+                <dd className="font-semibold text-strong">
                   {formatCurrency(
                     user.stats?.completed ? (user.stats.spent || 0) / user.stats.completed : 0,
                   )}

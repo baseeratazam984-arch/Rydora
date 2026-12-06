@@ -159,7 +159,7 @@ export default function NotificationsPanel({ role, endpoint, emptyAction = null 
               </span>
               <div className="min-w-0 flex-1">
                 <div className="flex items-start justify-between gap-2">
-                  <p className="text-sm font-semibold text-white">{notification.title}</p>
+                  <p className="text-sm font-semibold text-strong">{notification.title}</p>
                   {!notification.readAt ? (
                     <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-gold" />
                   ) : null}

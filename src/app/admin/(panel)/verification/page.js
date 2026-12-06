@@ -119,7 +119,7 @@ export default function AdminVerificationPage() {
                   <Avatar src={driver.profileImage} name={driver.name} size="md" />
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <p className="truncate font-semibold text-white">{driver.name}</p>
+                      <p className="truncate font-semibold text-strong">{driver.name}</p>
                       <VerificationPill status={driver.verificationStatus} />
                     </div>
                     <p className="mt-0.5 text-[11px] text-muted">
@@ -171,7 +171,7 @@ export default function AdminVerificationPage() {
                         <FileText size={15} />
                       </span>
                       <span className="min-w-0">
-                        <span className="block truncate text-xs font-semibold text-white">
+                        <span className="block truncate text-xs font-semibold text-strong">
                           {doc.label || DOCUMENT_TYPES.find((item) => item.id === doc.type)?.label || doc.type}
                         </span>
                         <span className="block truncate text-[10px] capitalize text-muted">

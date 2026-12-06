@@ -65,10 +65,10 @@ function mix(a, b, t) {
   return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 }
 
-const DARK = hex("#161616");
-const GOLD = hex("#d6a84f");
-const GOLD_LIGHT = hex("#f5d58a");
-const GOLD_DARK = hex("#b98b37");
+const DARK = hex("#164E63");
+const GOLD = hex("#00BFA6");
+const GOLD_LIGHT = hex("#7FE9D8");
+const GOLD_DARK = hex("#00BFA6");
 
 function insideRoundedRect(x, y, left, top, right, bottom, radius) {
   if (x < left || x > right || y < top || y > bottom) return false;
@@ -182,6 +182,31 @@ function render(size, { maskable = false } = {}) {
   return encodePng(size, size, output);
 }
 
+function encodeIco(images) {
+  const header = Buffer.alloc(6);
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
+  header.writeUInt16LE(images.length, 4);
+
+  const directory = Buffer.alloc(16 * images.length);
+  let offset = 6 + 16 * images.length;
+  images.forEach((image, index) => {
+    const entry = index * 16;
+    const dimension = image.size >= 256 ? 0 : image.size;
+    directory[entry] = dimension;
+    directory[entry + 1] = dimension;
+    directory[entry + 2] = 0;
+    directory[entry + 3] = 0;
+    directory.writeUInt16LE(1, entry + 4);
+    directory.writeUInt16LE(32, entry + 6);
+    directory.writeUInt32LE(image.data.length, entry + 8);
+    directory.writeUInt32LE(offset, entry + 12);
+    offset += image.data.length;
+  });
+
+  return Buffer.concat([header, directory, ...images.map((image) => image.data)]);
+}
+
 const targets = [
   ["icon-192.png", 192, {}],
   ["icon-512.png", 512, {}],
@@ -198,6 +223,12 @@ for (const [name, size, options] of targets) {
 
 writeFileSync(
   join(root, "public", "favicon.svg"),
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#161616" stroke="#353535"/><rect x="4" y="4" width="40" height="40" rx="11" fill="none" stroke="#d6a84f" stroke-opacity=".35"/><path d="M16 35V14h10.4a6.6 6.6 0 0 1 0 13.2H20.4" fill="none" stroke="#d6a84f" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M25.2 27.2 34 35" fill="none" stroke="#d6a84f" stroke-width="4.2" stroke-linecap="round"/></svg>`,
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="#164E63" stroke="#00BFA6"/><rect x="4" y="4" width="40" height="40" rx="11" fill="none" stroke="#00BFA6" stroke-opacity=".5"/><path d="M16 35V14h10.4a6.6 6.6 0 0 1 0 13.2H20.4" fill="none" stroke="#00BFA6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M25.2 27.2 34 35" fill="none" stroke="#00BFA6" stroke-width="4.2" stroke-linecap="round"/></svg>`,
 );
 console.log("generated public/favicon.svg");
+
+writeFileSync(
+  join(root, "src", "app", "favicon.ico"),
+  encodeIco([48, 32, 16].map((size) => ({ size, data: render(size) }))),
+);
+console.log("generated src/app/favicon.ico (48/32/16)");
